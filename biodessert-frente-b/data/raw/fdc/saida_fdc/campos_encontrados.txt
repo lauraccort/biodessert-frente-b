@@ -1,0 +1,45 @@
+Extração em 2026-11-21
+
+Resumo das consultas:
+pudding (Branded): 1446 resultados na base; 15 baixados
+flan (Branded): 67 resultados na base; 15 baixados
+dairy dessert (Branded): 17578 resultados na base; 15 baixados
+mousse (Branded): 296 resultados na base; 15 baixados
+milk (Foundation): 14 resultados na base; 5 baixados
+cream (Foundation): 3 resultados na base; 3 baixados
+strawberry (Foundation): 2 resultados na base; 2 baixados
+oats (Foundation): 5 resultados na base; 5 baixados
+
+Campos devolvidos pela API (por alimento):
+additionalDescriptions
+allHighlightFields
+brandName
+brandOwner
+commonNames
+dataSource
+dataType
+description
+fdcId
+finalFoodInputFoods
+foodAttributeTypes
+foodAttributes
+foodCategory
+foodMeasures
+foodNutrients
+foodVersionIds
+gtinUpc
+householdServingFullText
+ingredients
+marketCountry
+microbes
+modifiedDate
+mostRecentAcquisitionDate
+ndbNumber
+packageWeight
+publishedDate
+score
+servingSize
+servingSizeUnit
+shortDescription
+subbrandName
+tradeChannels

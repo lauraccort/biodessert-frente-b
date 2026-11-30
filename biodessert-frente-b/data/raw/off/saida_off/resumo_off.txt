@@ -1,0 +1,71 @@
+Extração em 2026-11-25
+
+Contagem de produtos por categoria (mundo x Brasil):
+  en:dairy-desserts: mundo = 52969 | Brasil = 294
+  en:puddings: mundo = 2932 | Brasil = 2
+  en:flans: mundo = 581 | Brasil = None
+  en:rice-puddings: mundo = None | Brasil = None
+  en:chocolate-mousses: mundo = 786 | Brasil = 1
+  en:flavoured-milk-jelly: mundo = None | Brasil = None
+  en:ice-creams: mundo = None | Brasil = 58
+  en:frozen-yogurts: mundo = 222 | Brasil = None
+  en:dairy-drinks: mundo = None | Brasil = None
+  en:fermented-milk-drinks: mundo = None | Brasil = 52
+  en:flavoured-milks: mundo = 2848 | Brasil = 20
+  en:protein-shakes: mundo = 1385 | Brasil = 1
+
+Produtos brasileiros mantidos (sem duplicatas): 128
+Produtos excluídos (iogurtes de colher): 238
+
+Produtos mantidos por categoria de busca (cada produto conta na primeira em que apareceu):
+  en:dairy-desserts: 56
+  en:puddings: 1
+  en:ice-creams: 50
+  en:flavoured-milks: 20
+  en:protein-shakes: 1
+
+Produtos sem lista de ingredientes (aditivos = não informado): 68
+Produtos sem prefixo GS1 Brasil (possivelmente importados): 22
+Ingredientes: 783 (com percentual declarado no rótulo: 7)
+Aditivos encontrados: 177
+Aditivos sem tradução no dicionário: E110, E120, E1200, E122, E123, E132, E150, E297, E307B, E322I, E331II, E331III, E339I, E339II, E339III, E340, E340II, E400, E428, E450I, E450III, E451, E451I, E452VI, E460I, E500, E500I, E500II
+
+Aditivos mais frequentes:
+  E14XX Amido modificado: 17
+  E412 Goma guar: 13
+  E471 Mono e diglicerídeos: 11
+  E466 Carboximetilcelulose (CMC): 10
+  E202 Sorbato de potássio: 9
+  E500: 9
+  E415 Goma xantana: 8
+  E500II: 8
+  E330 Ácido cítrico: 7
+  E460 Celulose: 6
+  E460I: 6
+  E428: 5
+  E339II: 5
+  E955 Sucralose: 4
+  E407 Carragena: 4
+
+Campos devolvidos pela API (por produto):
+additives_tags
+brands
+categories_tags
+code
+countries_tags
+ecoscore_tags
+ingredients
+ingredients_text
+ingredients_text_pt
+labels_tags
+nova_group
+nutriments
+nutriments_estimated
+nutrition_data
+nutrition_data_per
+nutrition_data_prepared_per
+product_name
+product_name_pt
+product_quantity
+product_quantity_unit
+quantity

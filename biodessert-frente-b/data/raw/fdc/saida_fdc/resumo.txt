@@ -1,0 +1,191 @@
+Extração em 2026-11-30
+
+Consultas que falharam: nenhuma
+
+Buscas:
+  pudding (Branded): 1446 resultados na base; 10 mantidos
+  flan (Branded): 67 resultados na base; 10 mantidos
+  custard (Branded): 1393 resultados na base; 10 mantidos
+  mousse (Branded): 296 resultados na base; 10 mantidos
+  yogurt (Branded): 22728 resultados na base; 10 mantidos
+  kefir (Branded): 406 resultados na base; 10 mantidos
+  ice cream (Branded): 62946 resultados na base; 10 mantidos
+  frozen yogurt (Branded): 52159 resultados na base; 10 mantidos
+  chocolate milk (Branded): 150173 resultados na base; 10 mantidos
+  protein shake (Branded): 42465 resultados na base; 10 mantidos
+  Leite integral (Foundation): 1 mantidos
+  Leite integral (SR Legacy): 0 mantidos
+  Leite desnatado (Foundation): 0 mantidos
+  Leite desnatado (SR Legacy): 1 mantidos
+  Leite semidesnatado (Foundation): 0 mantidos
+  Leite semidesnatado (SR Legacy): 1 mantidos
+  Leite em pó integral (Foundation): 0 mantidos
+  Leite em pó integral (SR Legacy): 1 mantidos
+  Leite em pó desnatado (Foundation): 0 mantidos
+  Leite em pó desnatado (SR Legacy): 1 mantidos
+  Leite condensado (Foundation): 0 mantidos
+  Leite condensado (SR Legacy): 1 mantidos
+  Creme de leite (Foundation): 1 mantidos
+  Creme de leite (SR Legacy): 1 mantidos
+  Creme de leite leve (Foundation): 0 mantidos
+  Creme de leite leve (SR Legacy): 1 mantidos
+  Manteiga (Foundation): 1 mantidos
+  Manteiga (SR Legacy): 1 mantidos
+  Iogurte natural integral (Foundation): 0 mantidos
+  Iogurte natural integral (SR Legacy): 1 mantidos
+  Iogurte grego natural (Foundation): 0 mantidos
+  Iogurte grego natural (SR Legacy): 1 mantidos
+  Kefir (Foundation): 0 mantidos
+  Kefir (SR Legacy): 1 mantidos
+  Cream cheese (Foundation): 0 mantidos
+  Cream cheese (SR Legacy): 1 mantidos
+  Ricota (Foundation): 0 mantidos
+  Ricota (SR Legacy): 1 mantidos
+  Soro de leite em pó (Foundation): 0 mantidos
+  Soro de leite em pó (SR Legacy): 1 mantidos
+  Açúcar refinado (Foundation): 1 mantidos
+  Açúcar refinado (SR Legacy): 1 mantidos
+  Açúcar mascavo (Foundation): 0 mantidos
+  Açúcar mascavo (SR Legacy): 1 mantidos
+  Mel (Foundation): 0 mantidos
+  Mel (SR Legacy): 1 mantidos
+  Ovo inteiro (Foundation): 0 mantidos
+  Ovo inteiro (SR Legacy): 1 mantidos
+  Gema de ovo (Foundation): 0 mantidos
+  Gema de ovo (SR Legacy): 1 mantidos
+  Clara de ovo (Foundation): 0 mantidos
+  Clara de ovo (SR Legacy): 1 mantidos
+  Amido de milho (Foundation): 0 mantidos
+  Amido de milho (SR Legacy): 1 mantidos
+  Aveia em flocos (Foundation): 1 mantidos
+  Aveia em flocos (SR Legacy): 0 mantidos
+  Farelo de aveia (Foundation): 0 mantidos
+  Farelo de aveia (SR Legacy): 1 mantidos
+  Farinha de arroz (Foundation): 0 mantidos
+  Farinha de arroz (SR Legacy): 1 mantidos
+  Tapioca (Foundation): 0 mantidos
+  Tapioca (SR Legacy): 1 mantidos
+  Chia (Foundation): 0 mantidos
+  Chia (SR Legacy): 1 mantidos
+  Linhaça (Foundation): 1 mantidos
+  Linhaça (SR Legacy): 1 mantidos
+  Gelatina em pó (Foundation): 0 mantidos
+  Gelatina em pó (SR Legacy): 1 mantidos
+  Ágar (Foundation): 0 mantidos
+  Ágar (SR Legacy): 1 mantidos
+  Cacau em pó (Foundation): 0 mantidos
+  Cacau em pó (SR Legacy): 1 mantidos
+  Chocolate amargo (Foundation): 0 mantidos
+  Chocolate amargo (SR Legacy): 1 mantidos
+  Chocolate ao leite (Foundation): 0 mantidos
+  Chocolate ao leite (SR Legacy): 1 mantidos
+  Morango (Foundation): 1 mantidos
+  Morango (SR Legacy): 1 mantidos
+  Manga (Foundation): 1 mantidos
+  Manga (SR Legacy): 1 mantidos
+  Maracujá (Foundation): 0 mantidos
+  Maracujá (SR Legacy): 1 mantidos
+  Acerola (Foundation): 0 mantidos
+  Acerola (SR Legacy): 1 mantidos
+  Goiaba (Foundation): 0 mantidos
+  Goiaba (SR Legacy): 1 mantidos
+  Banana (Foundation): 1 mantidos
+  Banana (SR Legacy): 1 mantidos
+  Abacaxi (Foundation): 1 mantidos
+  Abacaxi (SR Legacy): 1 mantidos
+  Mamão (Foundation): 0 mantidos
+  Mamão (SR Legacy): 1 mantidos
+  Mirtilo (Foundation): 0 mantidos
+  Mirtilo (SR Legacy): 1 mantidos
+  Framboesa (Foundation): 1 mantidos
+  Framboesa (SR Legacy): 1 mantidos
+  Amora (Foundation): 0 mantidos
+  Amora (SR Legacy): 1 mantidos
+  Laranja (Foundation): 1 mantidos
+  Laranja (SR Legacy): 1 mantidos
+  Limão (Foundation): 0 mantidos
+  Limão (SR Legacy): 1 mantidos
+  Pêssego (Foundation): 1 mantidos
+  Pêssego (SR Legacy): 1 mantidos
+  Maçã (Foundation): 1 mantidos
+  Maçã (SR Legacy): 1 mantidos
+  Abacate (Foundation): 0 mantidos
+  Abacate (SR Legacy): 1 mantidos
+  Coco (polpa) (Foundation): 0 mantidos
+  Coco (polpa) (SR Legacy): 1 mantidos
+  Leite de coco (Foundation): 0 mantidos
+  Leite de coco (SR Legacy): 1 mantidos
+
+Produtos comerciais mantidos: 100
+Ingredientes básicos mantidos: 63
+Resultados excluídos: 315
+  palavra fora do escopo: 104
+  categoria fora do escopo: 39
+  descrição sem o termo buscado: 1
+  faltam as palavras: 159
+  palavra proibida: 12
+
+Produtos comerciais sem lista de ingredientes: 0
+Produtos com o campo de microrganismos preenchido: 0
+Linhas de ingredientes: 1115 (compostas, com subingredientes entre parênteses: 149)
+Valores de nutrientes: 6919
+
+Agentes e grupos nos produtos comerciais (número de produtos, de 100):
+  carragena: 48
+  goma: 45
+  amido: 45
+  cultura (genérica): 33
+  emulsificante: 28
+  microrganismo nomeado: 24
+  celulose/CMC: 19
+  fosfato: 18
+  edulcorante: 13
+  gelatina: 5
+  pectina: 5
+  inulina/FOS: 4
+  extrato de alga: 3
+  polidextrose: 1
+
+Categorias do FDC entre os produtos mantidos:
+  Puddings & Custards: 29
+  Ice Cream & Frozen Yogurt: 22
+  Yogurt: 22
+  Milk: 14
+  Energy, Protein & Muscle Recovery Drinks: 9
+  Other Frozen Desserts: 4
+
+Campos devolvidos pela API (por alimento):
+additionalDescriptions
+allHighlightFields
+brandName
+brandOwner
+commonNames
+dataSource
+dataType
+description
+discontinuedDate
+fdcId
+finalFoodInputFoods
+foodAttributeTypes
+foodAttributes
+foodCategory
+foodMeasures
+foodNutrients
+foodVersionIds
+gtinUpc
+householdServingFullText
+ingredients
+marketCountry
+microbes
+modifiedDate
+mostRecentAcquisitionDate
+ndbNumber
+packageWeight
+publishedDate
+scientificName
+score
+servingSize
+servingSizeUnit
+shortDescription
+subbrandName
+tradeChannels

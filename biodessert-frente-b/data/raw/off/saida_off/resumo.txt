@@ -1,0 +1,66 @@
+Extração em 2026-11-25
+
+Contagem mundo x Brasil desligada (FAZER_CONTAGEM = False).
+
+Consultas que falharam (None = falha, não ausência de produtos): download de en:dairy-desserts, página 1, download de en:puddings, página 1, download de en:flans, página 1, download de en:yogurts, página 1, download de en:ice-creams, página 1, download de en:frozen-yogurts, página 1, download de en:flavoured-milks, página 1
+
+Produtos brasileiros mantidos (sem duplicatas): 22
+Produtos excluídos por categoria (en:rice-puddings): 0
+
+Produtos mantidos por categoria de busca (cada produto conta na primeira em que apareceu):
+  en:chocolate-mousses: 1
+  en:dairy-drinks: 10
+  en:fermented-milk-drinks: 10
+  en:protein-shakes: 1
+
+Produtos mantidos por tipo deduzido do nome (indicativo):
+  iogurte: 10
+  bebida láctea: 7
+  leite/bebida fermentada: 3
+  sobremesa láctea: 1
+  não identificado: 1
+
+Produtos sem lista de ingredientes (aditivos = não informado): 5
+Produtos sem prefixo GS1 Brasil (possivelmente importados): 0
+Ingredientes: 185 (com percentual declarado no rótulo: 0)
+Aditivos encontrados: 48
+Aditivos sem tradução no dicionário: E160B, E160BI, E270
+
+Aditivos mais frequentes:
+  E14XX Amido modificado: 7
+  E460 Celulose: 3
+  E460I Celulose: 3
+  E412 Goma guar: 3
+  E415 Goma xantana: 3
+  E339II Fosfatos de sódio: 3
+  E340 Fosfatos de potássio: 3
+  E340II Fosfatos de potássio: 3
+  E466 Carboximetilcelulose (CMC): 2
+  E955 Sucralose: 2
+  E202 Sorbato de potássio: 2
+  E331 Citratos de sódio: 1
+  E331III Citratos de sódio: 1
+  E471 Mono e diglicerídeos: 1
+  E418 Goma gelana: 1
+
+Campos devolvidos pela API (por produto):
+additives_tags
+brands
+categories_tags
+code
+countries_tags
+ecoscore_tags
+ingredients
+ingredients_text
+ingredients_text_pt
+labels_tags
+nova_group
+nutriments
+nutrition_data
+nutrition_data_per
+nutrition_data_prepared_per
+product_name
+product_name_pt
+product_quantity
+product_quantity_unit
+quantity

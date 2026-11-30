@@ -1,0 +1,186 @@
+﻿codigo_barras;ordem_no_rotulo;ingrediente_texto;ingrediente_padronizado;percentual_declarado;percentual_estimado_off
+7891025115656;1;Leite;en:milk;;54.56
+7891025115656;2;concentrado proteico de leite em pó;pt:concentrado proteico de leite em pó;;16.83
+7891025115656;3;cacau hidratado;pt:cacau hidratado;;8.47
+7891025115656;4;concentrado proteico de soro de leite em pó;pt:concentrado proteico de soro de leite em pó;;5.21
+7891025115656;5;enzima lactase;pt:enzima lactase;;3.58
+7891025115656;6;estabilizantes;pt:estabilizantes;;2
+7891025115656;7;carboximetilcelulose sódica;pt:carboximetilcelulose sódica;;2
+7891025115656;8;carragena;pt:carragena;;1.64
+7891025115656;9;citrato trissódico;en:e331iii;;1.35
+7891025115656;10;fosfatos dipotássico;en:e340ii;;1.14
+7891025115656;11;dissódico;pt:dissódico;;0.97
+7891025115656;12;aromatizantes e edulcorante artificial sucralose;pt:aromatizantes e edulcorante artificial sucralose;;0.85
+7891025115656;13;NÃO CONTÉM GLÚTEN;pt:NÃO CONTÉM GLÚTEN;;0.75
+7891025115656;14;ALÉRGICOS;pt:ALÉRGICOS;;0.7
+7894321722016;1;SORO DE LEITE;en:whey;;55.27
+7894321722016;2;LEITE INTEGRAL;en:whole-milk;;17.31
+7894321722016;3;CALDA DE CACAU;pt:CALDA DE CACAU;;9.33
+7894321722016;4;AÇÚCAR;en:sugar;;5.63
+7894321722016;5;ÓLEO MISTO VEGETAL;pt:ÓLEO MISTO VEGETAL;;4.42
+7894321722016;6;EXTRATO DE MALTE DE CEVADA;en:barley-malt-extract;;3.04
+7894321722016;7;FOSFATO TRICÁLCICO;en:e341iii;;2
+7894321722016;8;VITAMINAS;en:vitamins;;2
+7894321722016;9;SAL;en:salt;;0.2
+7894321722016;10;VITAMINA D3;en:cholecalciferol;;0.2
+7894321722016;11;ESTABILIZANTES;pt:ESTABILIZANTES;;0.2
+7894321722016;12;EMULSIFICANTES;pt:EMULSIFICANTES;;0.2
+7894321722016;13;AROMATIZANTES;pt:AROMATIZANTES;;0.2
+7896005800157;1;Açúcar;en:sugar;;55
+7896005800157;2;leite em pó;en:milk-powder;;17.02
+7896005800157;3;maltodextrina;en:maltodextrin;;8.55
+7896005800157;4;café solúvel;en:instant-coffee;;5.25
+7896005800157;5;desnatado;pt:desnatado;;3.6
+7896005800157;6;cacau em pó;en:cocoa-powder;;2.65
+7896005800157;7;canela em pó;en:cinnamon-powder;;2.04
+7896005800157;8;regulador de acidez bicarbonato composto lácteo com gordura vegetal sabor de leite;pt:regulador de acidez bicarbonato composto lácteo com gordura vegetal sabor de leite;;1.63
+7896005800157;9;leite em pó de sódio;pt:leite em pó de sódio;;1.34
+7896005800157;10;espessante carboximetilcelulose sódica;pt:espessante carboximetilcelulose sódica;;1.12
+7896005800157;11;antiumectante fosfato tricálcico;pt:antiumectante fosfato tricálcico;;0.96
+7896005800157;12;aromatizante;en:flavouring;;0.83
+7898215151807;1;Soro de leite e;en:whey;;52.5
+7898215151807;2;ou soro de leite em pó;en:whey-powder;;23.75
+7898215151807;3;leite integral e;en:whole-milk;;11.875
+7898215151807;4;ou leite em pó;en:milk-powder;;5.9375
+7898215151807;5;calda de cacau;pt:calda-de-cacau;;2.96875
+7898215151807;6;açúcar;en:sugar;;1.484375
+7898215151807;7;creme de leite;en:cream;;0.7421875
+7898215151807;8;amido modificado;en:modified-starch;;0.37109375
+7898215151807;9;cloreto de sódio;en:sodium-chloride;;0.185546875
+7898215151807;10;vitaminas;en:vitamins;;0.0927734375
+7898215151807;11;vitamin A;en:vitamin-a;;0.04638671875
+7898215151807;12;vitamin D;pt:vitamin-d;;0.023193359375
+7898215151807;13;espessantes;en:thickener;;0.0115966796875
+7898215151807;14;goma gelana;en:e418;;0.00579833984375
+7898215151807;15;carboximetilcelulose sódica;pt:carboximetilcelulose-sodica;;0.002899169921875
+7898215151807;16;goma xantana;en:e415;;0.0014495849609375
+7898215151807;17;aromatizantes e estabilizantes fosfato trissódico;pt:aromatizantes-e-estabilizantes-fosfato-trissodico;;0.00072479248046875
+7898215151807;18;fosfato dissódico;en:e339ii;;0.000362396240234375
+7898215151807;19;citrato de sódio;en:sodium-citrate;;0.000181198120117188
+7898215151807;20;ALÉRGICOS;pt:alergicos;;0.000181198120117188
+7891097103643;1;Leite desnatado e;en:skimmed-milk;;57.1428571428571
+7891097103643;2;ou leite desnatado;en:skimmed-milk;;21.4285714285714
+7891097103643;3;de morango;en:strawberry;;10.7142857142857
+7891097103643;4;enzima lactase;pt:enzima lactase;;5.35714285714286
+7891097103643;5;fermentos lácteos;en:lactic-ferments;;2.67857142857143
+7891097103643;6;estabilizantes pectinas;pt:estabilizantes pectinas;;1.33928571428572
+7891097103643;7;agar;en:e406;;1.33928571428572
+7898215153207;1;Leite desnatado concentrado COCOL leite;pt:leite-desnatado-concentrado-cocol-leite;;54.5454545454545
+7898215153207;2;concentrado;pt:concentrado;;22.7272727272727
+7898215153207;3;calda de Colágeno hidrolisado;pt:calda-de-colageno-hidrolisado;;11.3636363636364
+7898215153207;4;polidextrose;en:e1200;;5.68181818181818
+7898215153207;5;lactase;en:lactase;;2.84090909090909
+7898215153207;6;vitamina D;en:vitamin-d;;1.42045454545455
+7898215153207;7;estabilizantes e microcristalina;pt:estabilizantes-e-microcristalina;;0.710227272727273
+7898215153207;8;fosfato dipotássico dissódico;pt:fosfato-dipotassico-dissodico;;0.35511363636364
+7898215153207;9;fosfato trissódico;en:e339iii;;0.17755681818182
+7898215153207;10;ta;pt:ta;;0.0887784090909065
+7898215153207;11;aromalizantes e edulcorante gicosdeos de esteviol;pt:aromalizantes-e-edulcorante-gicosdeos-de-esteviol;;0.0887784090909065
+7891025118978;1;Ingr;pt:ingr;;54.1666666666667
+7891025118978;2;_concentrado proteico de leite_;pt:concentrado-proteico-de-leite;;22.9166666666667
+7891025118978;3;cacau hidratado;pt:cacau-hidratado;;11.4583333333333
+7891025118978;4;_concentrado proteico de soro de leite_;pt:concentrado-proteico-de-soro-de-leite;;5.72916666666667
+7891025118978;5;enzima lactase;pt:enzima-lactase;;2.86458333333334
+7891025118978;6;estabilizantes;pt:estabilizantes;;1.43229166666667
+7891025118978;7;carboximetilcelulose;en:e466;;0.716145833333336
+7891025118978;8;carragena;pt:carragena;;0.358072916666671
+7891025118978;9;citrato de sódio;en:sodium-citrate;;0.179036458333336
+7891025118978;10;fosfato dipotássico;en:e340ii;;0.0895182291666714
+7891025118978;11;fosfato dissódico;en:e339ii;;0.0447591145833357
+7891025118978;12;aromatizantes e edulcorante sucralose;pt:aromatizantes-e-edulcorante-sucralose;;0.0447591145833428
+7896224836098;1;Açúcar;en:acucar;;58.3333333333333
+7896224836098;2;cacau em pó;en:cacau-em-po;;20.8333333333333
+7896224836098;3;maltodextrina;en:maltodextrina;;10.4166666666667
+7896224836098;4;minerais;en:minerais;;5.20833333333333
+7896224836098;5;vitaminas;en:vitaminas;;2.60416666666666
+7896224836098;6;emulsificante lecitina de soja e aromatizante;en:emulsificante-lecitina-de-soja-e-aromatizante;;2.60416666666666
+7891025124177;1;leite e;en:milk;;60
+7891025124177;2;ou leite;en:milk;;20
+7891025124177;3;preparado de frutas;pt:preparado-de-frutas;;10
+7891025124177;4;soro de leite em pó amido modificado;pt:soro-de-leite-em-po-amido-modificado;;5
+7891025124177;5;enzima lactase e fermento lácteo;pt:enzima-lactase-e-fermento-lacteo;;5
+7896625211036;1;LEITE DESNATADO E;en:skimmed-milk;;52.2727272727273
+7896625211036;2;OU LEITE DESNATADO;en:skimmed-milk;;23.8636363636364
+7896625211036;3;LEITE INTEGRAL E;en:whole-milk;;11.9318181818182
+7896625211036;4;OU LEITE INTEGRAL;en:whole-milk;;5.96590909090909
+7896625211036;5;SORO DE LEITE E;en:whey;;2.98295454545455
+7896625211036;6;OU SORO DE LEITE;en:whey;;1.49147727272727
+7896625211036;7;CONCENTRADO PROTEICO DE SORO DE LEITE;pt:concentrado-proteico-de-soro-de-leite;;0.74573863636364
+7896625211036;8;AMIDO MODIFICADO;en:modified-starch;;0.37286931818182
+7896625211036;9;SORO DE LEITE EM PÓ;en:whey-powder;;0.186434659090907
+7896625211036;10;ENZIMA LACTASE;pt:enzima-lactase;;0.0932173295454533
+7896625211036;11;CORANTE CARAMELO I;pt:corante-caramelo-i;;0.0466086647727266
+7896625211036;12;ESTABILIZANTES;pt:estabilizantes;;0.0233043323863598
+7896625211036;13;FOSFATO DISSÓDICO;en:e339ii;;0.0116521661931799
+7896625211036;14;FOSFATO TRISSÓDICO;en:e339iii;;0.00582608309659349
+7896625211036;15;CARBOXIMETILCELULOSE SÓDICA E CARRAGENA;pt:carboximetilcelulose-sodica-e-carragena;;0.00291304154829675
+7896625211036;16;AROMATIZANTE;en:flavouring;;0.00145652077414837
+7896625211036;17;EDULCORANTES SUCRALOSE E ACESULFAME DE POTASSIO;pt:edulcorantes-sucralose-e-acesulfame-de-potassio;;0.000728260387077739
+7896625211036;18;NÃO CONTÉM GLÚTEN;pt:nao-contem-gluten;;0.00036413019353887
+7896625211036;19;ALÉRGICOS;pt:alergicos;;0.000182065096765882
+7896625211036;20;CONTÉM GLICOSE;en:glucose;;9.10325483829411e-05
+7896625211036;21;GALACTOSE;pt:galactose;;4.55162741914705e-05
+7896625211036;22;"""CONSUMIR PREFERENCIALMENTE SOB ORIENTAÇÃO DE NUTRICIONISTA OU MÉDICO."" ESTE PRODUTO NÃO É IOGURTE";pt:consumir-preferencialmente-sob-orientacao-de-nutricionista-ou-medico-este-produto-nao-e-iogurte;;4.55162741843651e-05
+7896060042240;1;AGUA;en:water;;57.1428571428571
+7896060042240;2;AÇÚCAR;en:sugar;;21.4285714285714
+7896060042240;3;LEITE EM PO;en:milk-powder;;10.7142857142857
+7896060042240;4;LEITE FERMENTADO;en:soured-milk;;5.35714285714286
+7896060042240;5;FIBRA DE SOJA;en:soy-fiber;;2.67857142857143
+7896060042240;6;ACIDULANTE ÁCIDO LATICO;pt:acidulante-acido-latico;;1.33928571428572
+7896060042240;7;AROMA IDENTICO AO NATURAL DE IOGURTE E ESTABILIZANTE CITRATO DE SODIO;pt:aroma-identico-ao-natural-de-iogurte-e-estabilizante-citrato-de-sodio;;1.33928571428572
+7891164028695;1;Leite integral e;en:whole-milk;;55
+7891164028695;2;ou leite em pó;en:milk-powder;;22.5
+7891164028695;3;soro de leite e;en:whey;;11.25
+7891164028695;4;ou soro de leite em pó;en:whey-powder;;5.625
+7891164028695;5;açúcar;en:sugar;;2.8125
+7891164028695;6;de morango;en:strawberry;;1.40625
+7891164028695;7;creme de soro de leite;pt:creme-de-soro-de-leite;;0.703125
+7891164028695;8;estabilizante;en:stabiliser;;0.3515625
+7891164028695;9;aroma natural de melaço;pt:aroma-natural-de-melaco;;0.17578125
+7891164028695;10;fermento lácteo;pt:fermento-lacteo;;0.17578125
+7891097000126;1;Leite integral e;en:whole-milk;;55.5555555555556
+7891097000126;2;ou leite integral;en:whole-milk;;22.2222222222222
+7891097000126;3;preparado de abacaxi;pt:preparado-de-abacaxi;;11.1111111111111
+7891097000126;4;leite em pó;en:milk-powder;;5.55555555555556
+7891097000126;5;amido modificado;en:modified-starch;;2.77777777777778
+7891097000126;6;concentrado proteico de leite;pt:concentrado-proteico-de-leite;;1.38888888888889
+7891097000126;7;concentrado proteico de soro de leite;pt:concentrado-proteico-de-soro-de-leite;;0.694444444444443
+7891097000126;8;fermentos lácteos;en:lactic-ferments;;0.347222222222221
+7891097000126;9;espessante pectina cítrica e estabilizante goma guar;pt:espessante-pectina-citrica-e-estabilizante-goma-guar;;0.347222222222229
+7891025124030;1;LEITE E;en:milk;;56.25
+7891025124030;2;OU LEITE;en:milk;;21.875
+7891025124030;3;SORO DE LEITE;en:whey;;10.9375
+7891025124030;4;SORO DE LEITE EM PÓ;en:whey-powder;;5.46875
+7891025124030;5;DE FRUTA;en:fruit;;2.734375
+7891025124030;6;FIBRA ALIMENTAR INULINA;pt:fibra-alimentar-inulina;;1.3671875
+7891025124030;7;ENZIMA LACTASE;pt:enzima-lactase;;0.68359375
+7891025124030;8;FERMENTO LÁCTEO E ESPESSANTE GELATINA;pt:fermento-lacteo-e-espessante-gelatina;;0.68359375
+7891097104770;1;Leite integral e;en:whole-milk;;55.5555555555556
+7891097104770;2;ou leite em pó;en:milk-powder;;22.2222222222222
+7891097104770;3;preparado de fruta sabor baunilha;pt:preparado-de-fruta-sabor-baunilha;;11.1111111111111
+7891097104770;4;açúcar;en:sugar;;5.55555555555556
+7891097104770;5;amido modificado;en:modified-starch;;2.77777777777778
+7891097104770;6;leite em pó;en:milk-powder;;1.38888888888889
+7891097104770;7;proteínas lácteas;en:milk-proteins;;0.694444444444443
+7891097104770;8;fermentos lácteos;en:lactic-ferments;;0.347222222222221
+7891097104770;9;estabilizante gelatina;pt:estabilizante-gelatina;;0.347222222222229
+7898014852813;1;Leite pasteurizado desnatado e;en:pasteurized-skimmed-milk;;56.25
+7898014852813;2;ou leite em pó;en:milk-powder;;21.875
+7898014852813;3;de açúcar;en:sugar;;10.9375
+7898014852813;4;de fruta;en:fruit;;5.46875
+7898014852813;5;fermento lácteo;pt:fermento-lacteo;;2.734375
+7898014852813;6;estabilizante;en:stabiliser;;1.3671875
+7898014852813;7;aroma idêntico ao natural de baunilha e corantes extrato de urucum;pt:aroma-identico-ao-natural-de-baunilha-e-corantes-extrato-de-urucum;;0.68359375
+7898014852813;8;caramelo IV;pt:caramelo-iv;;0.68359375
+7898064011659;1;Leite desnatado e;en:skimmed-milk;;54.1666666666667
+7898064011659;2;ou leite em pó;en:milk-powder;;22.9166666666667
+7898064011659;3;concentrado proteico de soro de leite em pó;pt:concentrado-proteico-de-soro-de-leite-em-po;;11.4583333333333
+7898064011659;4;leite integral e;en:whole-milk;;5.72916666666667
+7898064011659;5;ou leite em pó;en:milk-powder;;2.86458333333334
+7898064011659;6;amido modificado;en:modified-starch;;1.43229166666667
+7898064011659;7;soro de leite em pó;en:whey-powder;;0.716145833333336
+7898064011659;8;enzima lactase;pt:enzima-lactase;;0.358072916666671
+7898064011659;9;estabilizantes;pt:estabilizantes;;0.179036458333336
+7898064011659;10;aromatizantes e edulcorante sucralose ALERGICOS;pt:aromatizantes-e-edulcorante-sucralose-alergicos;;0.0895182291666714
+7898064011659;11;CONTEM GLICOSE;en:glucose;;0.0447591145833357
+7898064011659;12;GALACTOSE CONSUMIR PREFERENCIALMENTE SOB ORIENTACAO DE NUTRICIONISTA OU MÉDICO;pt:galactose-consumir-preferencialmente-sob-orientacao-de-nutricionista-ou-medico;;0.0447591145833428

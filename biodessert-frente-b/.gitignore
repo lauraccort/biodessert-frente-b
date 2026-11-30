@@ -1,0 +1,23 @@
+# Ambiente virtual e arquivos temporários do Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Variáveis de ambiente e chaves (nunca vão para o repositório)
+.env
+
+# FooDB: pacote de quase 1 GB e dados cujo uso comercial exige permissão dos autores
+data/raw/foodb/*
+!data/raw/foodb/.gitkeep
+
+# Respostas brutas das APIs: grandes e podem ser geradas de novo pelos scripts
+data/raw/**/json_bruto/
+
+# Comparação gerada a partir dos dados do FooDB
+data/raw/comparacao/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
