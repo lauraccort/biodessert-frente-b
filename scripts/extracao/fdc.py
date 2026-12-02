@@ -6,6 +6,8 @@ O que este script faz:
      filtra o que está fora do escopo e mantém uma pequena amostra por termo.
   2. Busca a composição de ingredientes básicos em "Foundation" e "SR Legacy"
      (os dois conjuntos com dados analíticos), só com descrições que correspondem ao ingrediente.
+     Ingredientes com FDC ID já conhecido são baixados direto pelo ID (INGREDIENTES_POR_ID),
+     e os IDs anotados pelas colegas são conferidos com os que a busca encontrou (CONFERIR_IDS).
   3. Salva as respostas brutas em JSON (evidência do teste).
   4. Organiza os dados em tabelas:
        - produtos.csv           -> um alimento por linha (produtos e ingredientes básicos)
@@ -40,6 +42,7 @@ from datetime import date
 # No PowerShell, para a sessão atual:  $env:FDC_API_KEY = "sua-chave"
 API_KEY = os.environ.get("FDC_API_KEY", "")
 URL_BUSCA = "https://api.nal.usda.gov/fdc/v1/foods/search"
+URL_POR_ID = "https://api.nal.usda.gov/fdc/v1/foods"  # vários alimentos pelo FDC ID
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # raiz do repositório
 PASTA = os.path.join(RAIZ, "data", "raw", "fdc")
 
@@ -99,17 +102,21 @@ FRUTAS_PROIBIDAS = ["juice", "canned", "frozen", "dried", "dehydrated", "sweeten
 
 INGREDIENTES_BASICOS = {
     # base láctea
-    "Leite integral": ("base láctea", "milk whole fluid", ["milk", "whole"],
+    # "3.25%" leva direto ao leite integral comum; sem isso, o SR Legacy só trazia leitelho,
+    # leite de búfala etc. entre os 10 primeiros resultados
+    "Leite integral": ("base láctea", "milk whole 3.25% milkfat", ["milk", "whole", "3.25%"],
                        LACTEOS_PROIBIDAS + ["dry", "powder", "buttermilk", "canned", "evaporated",
-                                            "condensed", "cheese", "yogurt", "greek", "kefir"]),
+                                            "condensed", "cheese", "yogurt", "greek", "kefir",
+                                            "without"]),
     "Leite desnatado": ("base láctea", "milk nonfat fluid", ["milk", "nonfat"],
-                        LACTEOS_PROIBIDAS + ["dry", "powder", "cheese", "yogurt", "greek"]),
+                        LACTEOS_PROIBIDAS + ["dry", "powder", "cheese", "yogurt", "greek",
+                                             "calcium", "solids"]),
     "Leite semidesnatado": ("base láctea", "milk reduced fat 2%", ["milk", "2%"],
                             LACTEOS_PROIBIDAS + ["dry", "powder", "cheese", "yogurt"]),
     "Leite em pó integral": ("base láctea", "milk dry whole", ["milk", "dry", "whole"],
                              LACTEOS_PROIBIDAS),
     "Leite em pó desnatado": ("base láctea", "milk dry nonfat", ["milk", "dry", "nonfat"],
-                              LACTEOS_PROIBIDAS),
+                              LACTEOS_PROIBIDAS + ["calcium"]),
     "Leite condensado": ("base láctea", "milk canned condensed sweetened",
                          ["milk", "condensed"], LACTEOS_PROIBIDAS),
     "Creme de leite": ("base láctea", "cream fluid heavy whipping", ["cream", "heavy"],
@@ -117,7 +124,9 @@ INGREDIENTES_BASICOS = {
     "Creme de leite leve": ("base láctea", "cream fluid light", ["cream", "light"],
                             ["sour", "cheese", "ice", "substitute", "imitation", "whipped"]),
     "Manteiga": ("base láctea", "butter without salt", ["butter"],
-                 ["peanut", "nut", "apple", "cookie", "oil", "margarine", "whipped"]),
+                 ["peanut", "nut", "almond", "cashew", "sunflower", "seed", "apple", "cookie",
+                  "oil", "margarine", "whipped",
+                  ", salted"]),  # ", salted" barra a manteiga com sal, mas não "unsalted"
     "Iogurte natural integral": ("base láctea", "yogurt plain whole milk", ["yogurt", "plain"],
                                  NAO_LACTEOS + ["frozen", "fruit", "vanilla"]),
     "Iogurte grego natural": ("base láctea", "yogurt greek plain", ["yogurt", "greek", "plain"],
@@ -142,7 +151,8 @@ INGREDIENTES_BASICOS = {
     "Amido de milho": ("amido/cereal", "cornstarch", ["cornstarch"], []),
     "Aveia em flocos": ("amido/cereal", "oats", ["oats"],
                         ["bread", "bar", "cookie", "puffed", "instant", "flavored", "milk"]),
-    "Farelo de aveia": ("fibra", "oat bran raw", ["oat bran"], ["muffin", "cooked"]),
+    "Farelo de aveia": ("fibra", "oat bran raw", ["oat bran", "raw"],
+                        ["muffin", "cooked", "prepared", "quaker"]),
     "Farinha de arroz": ("amido/cereal", "rice flour white", ["rice flour"], []),
     "Tapioca": ("amido/cereal", "tapioca pearl dry", ["tapioca"], ["pudding"]),
     # fibras, sementes e agentes de origem alimentar
@@ -160,25 +170,73 @@ INGREDIENTES_BASICOS = {
                            ["almond", "rice", "peanut", "beverage", "drink", "coated"]),
     # frutas
     "Morango": ("fruta", "strawberries raw", ["strawberries", "raw"], ["guava"] + FRUTAS_PROIBIDAS),
-    "Manga": ("fruta", "mangos raw", ["mango", "raw"], FRUTAS_PROIBIDAS),
+    # manga genérica; o Foundation só tem variedades (Ataulfo, Tommy Atkins), que ficam de fora
+    "Manga": ("fruta", "mangos raw", ["mango", "raw"],
+              ["ataulfo", "tommy", "kent", "keitt", "honey"] + FRUTAS_PROIBIDAS),
     "Maracujá": ("fruta", "passion-fruit raw", ["passion", "raw"], FRUTAS_PROIBIDAS),
     "Acerola": ("fruta", "acerola raw", ["acerola", "raw"], FRUTAS_PROIBIDAS),
     "Goiaba": ("fruta", "guavas common raw", ["guava", "raw"], ["strawberry"] + FRUTAS_PROIBIDAS),
-    "Banana": ("fruta", "bananas raw", ["bananas", "raw"], ["plantain"] + FRUTAS_PROIBIDAS),
+    "Banana": ("fruta", "bananas raw", ["bananas", "raw"],
+               ["plantain", "overripe"] + FRUTAS_PROIBIDAS),
     "Abacaxi": ("fruta", "pineapple raw", ["pineapple", "raw"], FRUTAS_PROIBIDAS),
     "Mamão": ("fruta", "papayas raw", ["papaya", "raw"], FRUTAS_PROIBIDAS),
     "Mirtilo": ("fruta", "blueberries raw", ["blueberries", "raw"], FRUTAS_PROIBIDAS),
     "Framboesa": ("fruta", "raspberries raw", ["raspberries", "raw"], FRUTAS_PROIBIDAS),
     "Amora": ("fruta", "blackberries raw", ["blackberries", "raw"], FRUTAS_PROIBIDAS),
-    "Laranja": ("fruta", "oranges raw", ["oranges", "raw"], ["peel"] + FRUTAS_PROIBIDAS),
+    # navel: a variedade que existe no Foundation e no SR Legacy, para os dois serem juntados
+    "Laranja": ("fruta", "oranges raw navels", ["oranges", "raw", "navels"],
+                ["peel"] + FRUTAS_PROIBIDAS),
     "Limão": ("fruta", "lemons raw without peel", ["lemons", "raw"], FRUTAS_PROIBIDAS),
     "Pêssego": ("fruta", "peaches yellow raw", ["peaches", "raw"], FRUTAS_PROIBIDAS),
-    "Maçã": ("fruta", "apples raw with skin", ["apples", "raw"], FRUTAS_PROIBIDAS),
+    # maçã genérica com casca; o Foundation só tem variedades (fuji, gala...), que ficam de fora
+    "Maçã": ("fruta", "apples raw with skin", ["apples", "raw", "with skin"],
+             ["fuji", "gala", "golden", "delicious", "granny", "honeycrisp", "pink lady", "braeburn"] + FRUTAS_PROIBIDAS),
+    # variedades que o Foundation tem, mantidas como ingredientes à parte da fruta genérica
+    "Maçã fuji": ("fruta", "apples fuji with skin raw", ["apples", "fuji"],
+                  ["without"] + FRUTAS_PROIBIDAS),
+    "Manga Ataulfo": ("fruta", "mango ataulfo peeled raw", ["mango", "ataulfo"], FRUTAS_PROIBIDAS),
     "Abacate": ("fruta", "avocados raw", ["avocados", "raw"], FRUTAS_PROIBIDAS),
     "Coco (polpa)": ("fruta", "nuts coconut meat raw", ["coconut", "raw"],
                      ["milk", "water", "cream", "oil"] + FRUTAS_PROIBIDAS),
     "Leite de coco": ("fruta", "nuts coconut milk raw", ["coconut milk"],
                       ["canned", "frozen", "sweetened", "beverage"]),
+    # acrescentados a partir da lista das colegas (ingredientes_sobremesas_light.xlsx)
+    "Queijo cottage": ("base láctea", "cheese cottage creamed large or small curd",
+                       ["cottage", "creamed"], ["fruit", "lowfat", "nonfat", "vegetables"]),
+    "Tâmara": ("fruta", "dates medjool", ["dates", "medjool"], []),
+    "Óleo de coco": ("gordura", "oil coconut", ["oil", "coconut"], ["hydrogenated"]),
+    "Extrato de baunilha": ("aroma/especiaria", "vanilla extract", ["vanilla", "extract"],
+                            ["imitation"]),
+    # acrescentados a partir dos artigos da planilha de formulações
+    "Gengibre em pó": ("aroma/especiaria", "spices ginger ground", ["ginger", "ground"], []),
+    "Canela em pó": ("aroma/especiaria", "spices cinnamon ground", ["cinnamon", "ground"], []),
+    "Whey protein isolado": ("proteína", "beverages whey protein powder isolate",
+                             ["whey", "isolate"], []),
+}
+
+# Ingredientes baixados direto pelo FDC ID (sem busca por termo).
+# nome em português -> (categoria, FDC ID, palavras que a descrição precisa ter).
+# Os IDs vieram da planilha das colegas e ainda não foram conferidos: se a descrição devolvida
+# pela API não tiver as palavras esperadas, o alimento é excluído e o motivo vai para
+# produtos_excluidos.csv (o ID provavelmente está errado).
+INGREDIENTES_POR_ID = {
+    "Uva": ("fruta", 174683, ["grapes"]),
+    "Kiwi": ("fruta", 168153, ["kiwi"]),
+    "Leite evaporado": ("base láctea", 171276, ["milk", "evaporated"]),
+    "Melaço": ("açúcar", 168820, ["molasses"]),
+    "Xarope de bordo": ("açúcar", 169661, ["maple"]),
+    "Geleia": ("açúcar", 169641, ["jam"]),
+    "Açúcar turbinado": ("açúcar", 170674, ["turbinado"]),
+}
+
+# IDs anotados pelas colegas para ingredientes que o script já busca por termo.
+# Não mudam a extração: só aparecem no resumo, dizendo se a busca chegou ao mesmo alimento.
+CONFERIR_IDS = {
+    "Maçã": 171688, "Banana": 173944, "Morango": 167762, "Manga": 169910,
+    "Abacaxi": 169124, "Laranja": 169097, "Mamão": 169926, "Cacau em pó": 169593,
+    "Açúcar refinado": 169655, "Açúcar mascavo": 168833, "Leite integral": 172217,
+    "Leite em pó integral": 173454, "Leite condensado": 171275, "Creme de leite": 170859,
+    "Iogurte natural integral": 171284,
 }
 TIPOS_REFERENCIA = ["Foundation", "SR Legacy"]
 ITENS_POR_INGREDIENTE = 10  # resultados pedidos por ingrediente e tipo de dado
@@ -240,6 +298,45 @@ def buscar(termo, tipo_dado, tamanho, pagina=1):
             print(f"  Falha na consulta '{termo}': {erro}")
             time.sleep(10)
     return None
+
+
+def buscar_por_id(ids):
+    """Baixa vários alimentos pelo FDC ID (POST /foods). Devolve a lista, ou None se falhar."""
+    corpo = json.dumps({"fdcIds": list(ids), "format": "full"}).encode("utf-8")
+    req = urllib.request.Request(f"{URL_POR_ID}?api_key={API_KEY}", data=corpo,
+                                 headers={"Content-Type": "application/json"}, method="POST")
+    for tentativa in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as erro:
+            if erro.code in (429, 503):
+                print("  Limite da API atingido ou servidor ocupado; aguardando 60 s...")
+                time.sleep(60)
+            else:
+                print(f"  Erro HTTP {erro.code} na busca por ID: {erro.reason}")
+                return None
+        except (urllib.error.URLError, TimeoutError, ConnectionError,
+                json.JSONDecodeError) as erro:
+            print(f"  Falha na busca por ID: {erro}")
+            time.sleep(10)
+    return None
+
+
+def normalizar(alimento):
+    """A busca por ID devolve os campos num formato diferente da busca por termo.
+    Converte para o formato da busca, para o resto do script funcionar igual."""
+    if "foodNutrients" in alimento and alimento["foodNutrients"] \
+            and "nutrient" in alimento["foodNutrients"][0]:
+        alimento = dict(alimento)
+        alimento["foodNutrients"] = [
+            {"nutrientName": n["nutrient"].get("name"), "value": n.get("amount"),
+             "unitName": (n["nutrient"].get("unitName") or "").upper()}
+            for n in alimento["foodNutrients"] if n.get("nutrient")]
+        if isinstance(alimento.get("foodCategory"), dict):
+            alimento["foodCategory"] = alimento["foodCategory"].get("description")
+        alimento.setdefault("publishedDate", alimento.get("publicationDate"))
+    return alimento
 
 
 def separar_ingredientes(texto):
@@ -411,19 +508,73 @@ def main():
                 fdc_id = alimento.get("fdcId")
                 if fdc_id in vistos:
                     continue
-                vistos.add(fdc_id)
                 motivo = motivo_exclusao_ingrediente(alimento.get("description"),
                                                      obrigatorias, proibidas)
                 if motivo:
+                    # não entra em "vistos": um alimento recusado aqui (ex.: maçã fuji na busca
+                    # da maçã genérica) ainda pode ser o certo para outro ingrediente
                     excluidos.append({"fdc_id": fdc_id, "termo_busca": f"{nome} ({tipo})",
                                       "descricao": alimento.get("description"),
                                       "motivo": motivo})
                     continue
+                vistos.add(fdc_id)
                 registrar(alimento, "ingrediente básico", nome, produtos, ingredientes, nutrientes,
                           categoria)
                 mantidos += 1
             resumo_buscas.append(f"  {nome} ({tipo}): {mantidos} mantidos")
         # ingredientes sem nenhum resultado nos dois conjuntos ficam registrados para revisão
+
+    # 2b. Ingredientes pelo FDC ID
+    if INGREDIENTES_POR_ID:
+        print("Baixando ingredientes pelo FDC ID...")
+        por_id = {i: nome for nome, (_, i, _) in INGREDIENTES_POR_ID.items()}
+        resposta = buscar_por_id(por_id.keys())
+        time.sleep(1)
+        if resposta is None:
+            falhas.append("ingredientes pelo FDC ID")
+            resposta = []
+        salvar_json(resposta, "por_id.json")
+        devolvidos = set()
+        for alimento in resposta:
+            alimento = normalizar(alimento)
+            campos.update(alimento.keys())
+            fdc_id = alimento.get("fdcId")
+            nome = por_id.get(fdc_id)
+            if nome is None:
+                continue
+            devolvidos.add(fdc_id)
+            categoria, _, esperadas = INGREDIENTES_POR_ID[nome]
+            if fdc_id in vistos:
+                resumo_buscas.append(f"  {nome} (ID {fdc_id}): já obtido pela busca por termo")
+                continue
+            vistos.add(fdc_id)
+            motivo = motivo_exclusao_ingrediente(alimento.get("description"), esperadas, [])
+            if alimento.get("dataType") not in TIPOS_REFERENCIA:
+                motivo = f"conjunto fora do escopo: {alimento.get('dataType')}"
+            if motivo:
+                excluidos.append({"fdc_id": fdc_id, "termo_busca": f"{nome} (ID informado)",
+                                  "descricao": alimento.get("description"),
+                                  "motivo": "ID não corresponde ao ingrediente; " + motivo})
+                resumo_buscas.append(f"  {nome} (ID {fdc_id}): excluído, confira o ID")
+                continue
+            registrar(alimento, "ingrediente básico", nome, produtos, ingredientes, nutrientes,
+                      categoria)
+            resumo_buscas.append(f"  {nome} (ID {fdc_id}, {alimento.get('dataType')}): mantido")
+        for fdc_id, nome in por_id.items():
+            if fdc_id not in devolvidos and resposta:
+                resumo_buscas.append(f"  {nome} (ID {fdc_id}): a API não devolveu este ID")
+
+    # 2c. Conferência dos IDs das colegas com o que a busca encontrou
+    conferencia = []
+    for nome, fdc_id in CONFERIR_IDS.items():
+        achados = [f"{p['fdc_id']} ({p['tipo_dado']})" for p in produtos
+                   if p["grupo"] == "ingrediente básico" and p["termo_busca"] == nome]
+        if any(str(fdc_id) == a.split(" ")[0] for a in achados):
+            situacao = "igual ao encontrado pela busca"
+        else:
+            situacao = ("diferente; a busca encontrou " + ", ".join(achados) if achados
+                        else "a busca não manteve nenhum alimento para comparar")
+        conferencia.append(f"  {nome}: ID das colegas {fdc_id} -> {situacao}")
 
     # 3. Salvar tabelas
     col_prod = list(produtos[0].keys()) if produtos else ["fdc_id"]
@@ -461,6 +612,9 @@ def main():
         "",
         "Buscas:",
     ] + resumo_buscas + [
+        "",
+        "Conferência dos IDs anotados pelas colegas:",
+    ] + conferencia + [
         "",
         f"Produtos comerciais mantidos: {len(comerciais)}",
         f"Ingredientes básicos mantidos: {len(produtos) - len(comerciais)}",

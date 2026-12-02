@@ -17,12 +17,11 @@ Como usar (a partir da raiz do repositório):  python scripts/gerar_json/ingredi
 import json
 import os
 from datetime import date
-
 import pandas as pd
 
 # ---------------------------------------------------------------- onde estão os dados
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # raiz do repositório
-SAIDA_FDC = os.path.join(RAIZ, "data", "raw", "fdc", "saida_fdc")
+SAIDA_FDC = os.path.join(RAIZ, "data", "raw", "fdc")
 PASTA_SAIDA = os.path.join(RAIZ, "data", "processed")
 
 # Ordem de prioridade: o primeiro conjunto da lista prevalece quando há divergência
