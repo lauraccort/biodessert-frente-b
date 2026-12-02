@@ -25,8 +25,8 @@ from datetime import date
 import pandas as pd
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # raiz do repositório
-SAIDA_OFF = os.path.join(RAIZ, "data", "raw", "off", "saida_off")
-SAIDA_FDC = os.path.join(RAIZ, "data", "raw", "fdc", "saida_fdc")
+SAIDA_OFF = os.path.join(RAIZ, "data", "raw", "off")
+SAIDA_FDC = os.path.join(RAIZ, "data", "raw", "fdc")
 ARQUIVO_ARTIGOS = os.path.join(RAIZ, "data", "artigos", "formulacoes_artigos.xlsx")
 PASTA_SAIDA = os.path.join(RAIZ, "data", "processed")
 
