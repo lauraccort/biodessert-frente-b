@@ -45,7 +45,16 @@ FORMULACOES = {
          "aditivos": [], "fontes": [{"tipo": "artigo", "doi": "10.0000/teste"}]},
     ],
 }
+FUNCIONAIS = {
+    "gerado_em": "2026-01-01", "observacao": "teste", "ingredientes_funcionais": [{
+        "id": "FUN-001", "nome": "Glicosídeos de esteviol (estévia)", "sinonimos": ["estévia"],
+        "categoria": "edulcorante", "ins": "960",
+        "energia_kcal_por_g": {"valor": "não aplicável", "fonte": None},
+        "fontes": [{"id_fonte": "F03", "referencia": "WHO/JECFA. Steviol glycosides"}]}],
+}
 (PASTA / "ingredientes.json").write_text(json.dumps(INGREDIENTES), encoding="utf-8")
+(PASTA / "funcionais.json").write_text(json.dumps(FUNCIONAIS), encoding="utf-8")
+os.environ["BIODESSERT_B_FUNCIONAIS"] = str(PASTA / "funcionais.json")
 (PASTA / "formulacoes.json").write_text(json.dumps(FORMULACOES), encoding="utf-8")
 os.environ["BIODESSERT_B_INGREDIENTES"] = str(PASTA / "ingredientes.json")
 os.environ["BIODESSERT_B_FORMULACOES"] = str(PASTA / "formulacoes.json")
@@ -60,7 +69,8 @@ class TestAPI(unittest.TestCase):
     def test_inicio(self):
         r = cliente.get("/")
         self.assertEqual(r.status_code, 200)
-        self.assertEqual(r.json()["ingredientes"]["total"], 1)
+        self.assertEqual(r.json()["ingredientes"]["total"], 2)
+        self.assertEqual(r.json()["ingredientes"]["fichas_de_ingredientes_funcionais"]["total"], 1)
         self.assertEqual(r.json()["formulacoes"]["total"], 3)
 
     def test_filtro_sem_acento_e_componente(self):
@@ -68,6 +78,28 @@ class TestAPI(unittest.TestCase):
         ing = r.json()["ingredientes"][0]
         self.assertEqual(len(ing["composicao"]), 1)
         self.assertEqual(ing["composicao"][0]["valor"], 59.6)
+
+    def test_ingredientes_das_duas_origens(self):
+        r = cliente.get("/ingredientes")
+        self.assertEqual(r.json()["total"], 2)
+        r = cliente.get("/ingredientes", params={"origem": "funcional"})
+        self.assertEqual([i["id"] for i in r.json()["ingredientes"]], ["FUN-001"])
+        r = cliente.get("/ingredientes", params={"origem": "fdc"})
+        self.assertEqual([i["id"] for i in r.json()["ingredientes"]], ["ING-0001"])
+
+    def test_ficha_por_sinonimo_ins_e_codigo(self):
+        r = cliente.get("/ingredientes", params={"nome": "estevia"})
+        self.assertEqual(r.json()["total"], 1)
+        r = cliente.get("/ingredientes", params={"nome": "960"})
+        self.assertEqual(r.json()["total"], 1)
+        r = cliente.get("/ingredientes/fun-001")
+        self.assertEqual(r.json()["origem"], "ficha de ingrediente funcional")
+        r = cliente.get("/ingredientes", params={"componente": "calcium"})
+        self.assertEqual(r.json()["total"], 2)
+
+    def test_fontes_das_fichas(self):
+        r = cliente.get("/fontes", params={"base": "jecfa"})
+        self.assertEqual([f["registro_id"] for f in r.json()["fontes"]], ["FUN-001"])
 
     def test_ingrediente_inexistente(self):
         self.assertEqual(cliente.get("/ingredientes/ING-9999").status_code, 404)

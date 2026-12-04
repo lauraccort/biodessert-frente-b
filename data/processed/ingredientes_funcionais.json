@@ -1,0 +1,1038 @@
+{
+  "descricao": "Fichas de ingredientes funcionais usados em sobremesas lácteas e que não estão no FoodData Central (polióis, edulcorantes, fibras e gomas)",
+  "observacao": "Cada informação com número ou situação legal traz a fonte. Descrições, doçura relativa e faixas de uso vieram de levantamento da equipe e estão a conferir. Faixas de uso tiradas de artigos descrevem aquele estudo, não são recomendação. Efeito prebiótico in vitro não comprova benefício à saúde.",
+  "gerado_em": "2026-12-04",
+  "total": 17,
+  "ingredientes_funcionais": [
+    {
+      "id": "FUN-001",
+      "nome": "Eritritol",
+      "sinonimos": [
+        "eritritol"
+      ],
+      "categoria": "poliol",
+      "ins": "968",
+      "funcao_tecnologica": [
+        "edulcorante",
+        "agente de corpo"
+      ],
+      "descricao_uso": "Poliol com cerca de 60–80% da doçura do açúcar e quase sem calorias. Efeito refrescante na boca; bem tolerado.",
+      "faixa_uso_tipica": "não informado",
+      "poder_adocante_relativo": "0,6–0,8",
+      "energia_kcal_por_g": {
+        "valor": 0,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "A planilha das colegas usava cerca de 0,3 kcal/g; o fator oficial no Brasil é 0 kcal/g (IN 75/2020, Anexo XXII).",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-002",
+      "nome": "Xilitol",
+      "sinonimos": [
+        "xilitol"
+      ],
+      "categoria": "poliol",
+      "ins": "967",
+      "funcao_tecnologica": [
+        "edulcorante",
+        "umectante"
+      ],
+      "descricao_uso": "Poliol com doçura quase igual à do açúcar. Efeito laxativo em excesso.",
+      "faixa_uso_tipica": "não informado",
+      "poder_adocante_relativo": "cerca de 1",
+      "energia_kcal_por_g": {
+        "valor": 2.4,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "Limite de tolerância citado pelas colegas (20 g por dose, 60 g/dia) sem fonte: a conferir.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-003",
+      "nome": "Maltitol",
+      "sinonimos": [
+        "maltitol",
+        "xarope de maltitol"
+      ],
+      "categoria": "poliol",
+      "ins": "965",
+      "funcao_tecnologica": [
+        "edulcorante",
+        "agente de corpo",
+        "umectante"
+      ],
+      "descricao_uso": "Poliol com 75–90% da doçura do açúcar. Muito usado em chocolates e sorvetes.",
+      "faixa_uso_tipica": "não informado",
+      "poder_adocante_relativo": "0,75–0,9",
+      "energia_kcal_por_g": {
+        "valor": 2.1,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": null,
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-004",
+      "nome": "Sorbitol",
+      "sinonimos": [
+        "sorbitol",
+        "xarope de sorbitol"
+      ],
+      "categoria": "poliol",
+      "ins": "420",
+      "funcao_tecnologica": [
+        "edulcorante",
+        "umectante",
+        "agente de corpo"
+      ],
+      "descricao_uso": "Poliol com cerca de 50–60% da doçura do açúcar. Dá corpo e retém umidade.",
+      "faixa_uso_tipica": "13% na formulação otimizada de Hosseinipour et al. (2024)",
+      "poder_adocante_relativo": "0,5–0,6",
+      "energia_kcal_por_g": {
+        "valor": 2.6,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "A planilha das colegas usava 2,4 kcal/g; o fator oficial no Brasil é 2,6 kcal/g. Faixa de uso: valor de um artigo, não uma recomendação (fonte F09).",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F09",
+          "referencia": "Planilha de formulações de artigos científicos da Frente B (Hosseinipour et al., 2024; Hemmati et al., 2022; Morais et al., 2014; González-Tomás et al., 2009).",
+          "link": "https://docs.google.com/spreadsheets/d/1xVisumek7ATJErl3K_bfOO6QXja77GQoKlqysA5PcSc",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-005",
+      "nome": "Lactitol",
+      "sinonimos": [
+        "lactitol"
+      ],
+      "categoria": "poliol",
+      "ins": "966",
+      "funcao_tecnologica": [
+        "edulcorante",
+        "agente de corpo"
+      ],
+      "descricao_uso": "Poliol derivado da lactose, com cerca de 30–40% da doçura do açúcar.",
+      "faixa_uso_tipica": "não informado",
+      "poder_adocante_relativo": "0,3–0,4",
+      "energia_kcal_por_g": {
+        "valor": 2,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "Derivado da lactose: verificar implicações para produtos sem lactose.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-006",
+      "nome": "Alulose",
+      "sinonimos": [
+        "D-alulose",
+        "D-psicose",
+        "psicose"
+      ],
+      "categoria": "açúcar raro",
+      "ins": null,
+      "funcao_tecnologica": [
+        "edulcorante",
+        "agente de corpo"
+      ],
+      "descricao_uso": "Açúcar raro com cerca de 70% da doçura do açúcar, pouca caloria e que carameliza. Usado em sorvetes em outros países.",
+      "faixa_uso_tipica": "não informado",
+      "poder_adocante_relativo": "cerca de 0,7",
+      "energia_kcal_por_g": {
+        "valor": "não informado",
+        "fonte": null
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Não autorizada no Brasil: não consta da lista de substâncias autorizadas como adoçante ou ingrediente alimentar; produto com alulose proibido pela Anvisa em 22/12/2025. Nenhuma aprovação posterior encontrada até 04/12/2026.",
+        "fonte": "F05"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "Não aparece entre os fatores de energia da IN 75/2020. Não deve entrar em formulações para o mercado brasileiro enquanto não for autorizada.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F05",
+          "referencia": "Anvisa proíbe alimento com ingrediente não autorizado (alulose), resolução publicada em 22/12/2025. Legismap.",
+          "link": "https://legismap.com.br/conteudos/artigos-e-noticias/anvisa-proibe-alimento-com-ingrediente-nao-autorizado",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-007",
+      "nome": "Sucralose",
+      "sinonimos": [
+        "sucralose"
+      ],
+      "categoria": "edulcorante",
+      "ins": "955",
+      "funcao_tecnologica": [
+        "edulcorante de alta intensidade"
+      ],
+      "descricao_uso": "Cerca de 600 vezes mais doce que o açúcar, sem calorias. Usada em miligramas.",
+      "faixa_uso_tipica": "0,05% na formulação otimizada de Hosseinipour et al. (2024)",
+      "poder_adocante_relativo": "cerca de 600",
+      "energia_kcal_por_g": {
+        "valor": "não aplicável (uso em miligramas)",
+        "fonte": null
+      },
+      "ida": {
+        "valor": "0–15 mg/kg de peso corporal por dia",
+        "fonte": "F04"
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "Adoçantes de mesa com sucralose costumam ter maltodextrina como veículo, que tem calorias. IDA: avaliação da EFSA (2026), que manteve 15 mg/kg pc/dia.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F04",
+          "referencia": "EFSA Panel on Food Additives and Flavourings. Re-evaluation of sucralose (E 955) as a food additive (IDA de 15 mg/kg pc/dia mantida).",
+          "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12911467",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-008",
+      "nome": "Glicosídeos de esteviol (estévia)",
+      "sinonimos": [
+        "estévia",
+        "esteviosídeo",
+        "rebaudiosídeo A"
+      ],
+      "categoria": "edulcorante",
+      "ins": "960",
+      "funcao_tecnologica": [
+        "edulcorante de alta intensidade"
+      ],
+      "descricao_uso": "Extrato de folha, 200–300 vezes mais doce que o açúcar. Pode deixar gosto residual.",
+      "faixa_uso_tipica": "não informado",
+      "poder_adocante_relativo": "200–300",
+      "energia_kcal_por_g": {
+        "valor": "não aplicável (uso em miligramas)",
+        "fonte": null
+      },
+      "ida": {
+        "valor": "0–4 mg/kg de peso corporal por dia, expressa como esteviol",
+        "fonte": "F03"
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "Produtos comerciais costumam misturar com eritritol. IDA confirmada pelo JECFA em 2026.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F03",
+          "referencia": "WHO/JECFA. Steviol glycosides – avaliações (IDA 0–4 mg/kg pc, expressa como esteviol).",
+          "link": "https://apps.who.int/food-additives-contaminants-jecfa-database/chemical.aspx?chemID=267",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-009",
+      "nome": "Polidextrose",
+      "sinonimos": [
+        "polidextrose"
+      ],
+      "categoria": "fibra/agente de corpo",
+      "ins": "1200",
+      "funcao_tecnologica": [
+        "agente de corpo",
+        "umectante",
+        "fibra"
+      ],
+      "descricao_uso": "Fibra de baixa caloria que repõe o volume do açúcar em sobremesas light.",
+      "faixa_uso_tipica": "1,51% na formulação otimizada de Hosseinipour et al. (2024)",
+      "poder_adocante_relativo": "não se aplica (sem doçura relevante)",
+      "energia_kcal_por_g": {
+        "valor": 1,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "Em Hosseinipour et al. (2024), reduziu mais a viscosidade que a inulina.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-010",
+      "nome": "Inulina / FOS",
+      "sinonimos": [
+        "inulina",
+        "fruto-oligossacarídeos",
+        "oligofrutose"
+      ],
+      "categoria": "fibra/agente de corpo",
+      "ins": null,
+      "funcao_tecnologica": [
+        "fibra",
+        "agente de corpo",
+        "substituto parcial de gordura e açúcar"
+      ],
+      "descricao_uso": "Fibra de chicória que dá cremosidade e doçura leve; em excesso causa gases.",
+      "faixa_uso_tipica": "2,49% (Hosseinipour et al., 2024); 4% (Hemmati et al., 2022); 7,5% (Morais et al., 2014; González-Tomás et al., 2009)",
+      "poder_adocante_relativo": "baixo (varia com o tamanho da cadeia)",
+      "energia_kcal_por_g": {
+        "valor": 2,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Ingrediente alimentar (fibra), não aditivo.",
+        "fonte": null
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "Fator de 2 kcal/g é o da fibra alimentar solúvel (IN 75/2020). Faixas de uso vêm dos artigos da planilha de formulações (F09), não são recomendação.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F09",
+          "referencia": "Planilha de formulações de artigos científicos da Frente B (Hosseinipour et al., 2024; Hemmati et al., 2022; Morais et al., 2014; González-Tomás et al., 2009).",
+          "link": "https://docs.google.com/spreadsheets/d/1xVisumek7ATJErl3K_bfOO6QXja77GQoKlqysA5PcSc",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-011",
+      "nome": "Maltodextrina",
+      "sinonimos": [
+        "maltodextrina"
+      ],
+      "categoria": "carboidrato",
+      "ins": null,
+      "funcao_tecnologica": [
+        "agente de corpo"
+      ],
+      "descricao_uso": "Carboidrato de amido, pouco doce. Dá corpo, mas tem calorias.",
+      "faixa_uso_tipica": "não informado",
+      "poder_adocante_relativo": "baixo",
+      "energia_kcal_por_g": {
+        "valor": 4,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "não se aplica (ingrediente)",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Ingrediente alimentar. O regulamento de sobremesa láctea admite a adição de amidos, amidos modificados e maltodextrina.",
+        "fonte": "F08"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "Fator de 4 kcal/g é o dos carboidratos (exceto polióis).",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F08",
+          "referencia": "BRASIL. MAPA. Instrução Normativa SDA nº 72, de 24 de julho de 2020 – RTIQ de sobremesa láctea.",
+          "link": "https://wp.ufpel.edu.br/inspleite/files/2020/07/INSTRU%C3%87%C3%83O-NORMATIVA-N%C2%BA-72-DE-24-DE-JULHO-DE-2020-DOU-Imprensa-Nacional.pdf",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-012",
+      "nome": "Psyllium (casca)",
+      "sinonimos": [
+        "psílio",
+        "Plantago ovata"
+      ],
+      "categoria": "fibra/agente de corpo",
+      "ins": null,
+      "funcao_tecnologica": [
+        "fibra",
+        "espessante/gelificante"
+      ],
+      "descricao_uso": "Fibra solúvel que forma gel. Dá estrutura a pudins e sorvetes.",
+      "faixa_uso_tipica": "não informado",
+      "poder_adocante_relativo": "não se aplica",
+      "energia_kcal_por_g": {
+        "valor": "não informado",
+        "fonte": null
+      },
+      "ida": {
+        "valor": "não se aplica (ingrediente)",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Ingrediente alimentar (fibra), não aditivo. A conferir.",
+        "fonte": null
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "Valor energético depende da proporção de fibra solúvel e insolúvel.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-013",
+      "nome": "Pectina",
+      "sinonimos": [
+        "pectina",
+        "pectina amidada"
+      ],
+      "categoria": "gelificante/espessante",
+      "ins": "440",
+      "funcao_tecnologica": [
+        "gelificante",
+        "espessante",
+        "estabilizante"
+      ],
+      "descricao_uso": "Fibra de fruta. Gel de geleias, mousses de fruta e coberturas.",
+      "faixa_uso_tipica": "0,5–2%",
+      "poder_adocante_relativo": "não se aplica",
+      "energia_kcal_por_g": {
+        "valor": 2,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "2 kcal/g: fator da fibra alimentar solúvel, se for declarada como fibra.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-014",
+      "nome": "Carragena",
+      "sinonimos": [
+        "carragenana",
+        "kappa, iota e lambda carragena"
+      ],
+      "categoria": "gelificante/espessante",
+      "ins": "407",
+      "funcao_tecnologica": [
+        "gelificante",
+        "espessante",
+        "estabilizante"
+      ],
+      "descricao_uso": "Extrato de alga. Dá cremosidade a flans, sorvetes e sobremesas lácteas.",
+      "faixa_uso_tipica": "0,05–0,3%; 0,5% de kappa carragena em Hosseinipour et al. (2024)",
+      "poder_adocante_relativo": "não se aplica",
+      "energia_kcal_por_g": {
+        "valor": 2,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "Agente mais frequente nas formulações comerciais do DataHub (48 de 100 produtos do FDC Branded). 2 kcal/g: fator da fibra solúvel, se declarada como fibra.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-015",
+      "nome": "Goma guar",
+      "sinonimos": [
+        "guar"
+      ],
+      "categoria": "gelificante/espessante",
+      "ins": "412",
+      "funcao_tecnologica": [
+        "espessante",
+        "estabilizante"
+      ],
+      "descricao_uso": "Fibra de leguminosa. Evita cristais de gelo e engrossa.",
+      "faixa_uso_tipica": "0,1–0,5%; 0,2% de guar + xantana (2:1) em Morais et al. (2014)",
+      "poder_adocante_relativo": "não se aplica",
+      "energia_kcal_por_g": {
+        "valor": 2,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "2 kcal/g: fator da fibra solúvel, se declarada como fibra.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-016",
+      "nome": "Goma xantana",
+      "sinonimos": [
+        "xantana"
+      ],
+      "categoria": "gelificante/espessante",
+      "ins": "415",
+      "funcao_tecnologica": [
+        "espessante",
+        "estabilizante"
+      ],
+      "descricao_uso": "Obtida por fermentação bacteriana. Espessa e estabiliza emulsões.",
+      "faixa_uso_tipica": "0,1–0,5%; 0,2% em Hemmati et al. (2022)",
+      "poder_adocante_relativo": "não se aplica",
+      "energia_kcal_por_g": {
+        "valor": 2,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "2 kcal/g: fator da fibra solúvel, se declarada como fibra.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "FUN-017",
+      "nome": "Goma jataí (alfarroba)",
+      "sinonimos": [
+        "goma locusta",
+        "goma de alfarroba",
+        "LBG"
+      ],
+      "categoria": "gelificante/espessante",
+      "ins": "410",
+      "funcao_tecnologica": [
+        "espessante",
+        "estabilizante",
+        "gelificante (em sinergia)"
+      ],
+      "descricao_uso": "Fibra de semente. Sinérgica com carragena e xantana.",
+      "faixa_uso_tipica": "0,1–0,5%",
+      "poder_adocante_relativo": "não se aplica",
+      "energia_kcal_por_g": {
+        "valor": 2,
+        "fonte": "F01"
+      },
+      "ida": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "situacao_brasil": {
+        "valor": "Aditivo alimentar regulado pela IN Anvisa nº 211/2023. Funções e limites por categoria (leites fermentados, sobremesas lácteas, gelados comestíveis) a conferir no Anexo III.",
+        "fonte": "F02"
+      },
+      "efeito_probioticos": {
+        "valor": "a pesquisar",
+        "fonte": null
+      },
+      "observacoes": "2 kcal/g: fator da fibra solúvel, se declarada como fibra.",
+      "curadoria": {
+        "origem_informacao": "descricao_uso, poder_adocante_relativo e faixa de uso geral: planilha das colegas (F06), a conferir; kcal_por_g, ida e situacao_brasil: fontes indicadas; INS: a conferir na IN 211/2023",
+        "situacao_conferencia": "parcialmente conferido"
+      },
+      "fontes": [
+        {
+          "id_fonte": "F01",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+          "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F02",
+          "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+          "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+          "data_consulta": "2026-12-04"
+        },
+        {
+          "id_fonte": "F06",
+          "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+          "link": null,
+          "data_consulta": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "fontes": [
+    {
+      "id_fonte": "F01",
+      "referencia": "BRASIL. Anvisa. Instrução Normativa nº 75, de 8 de outubro de 2020, Anexo XXII – Fatores de conversão para determinação do valor energético dos alimentos.",
+      "link": "https://www.normasbrasil.com.br/norma/instrucao-normativa-75-2020_458476.html",
+      "data_consulta": "2026-12-04"
+    },
+    {
+      "id_fonte": "F02",
+      "referencia": "BRASIL. Anvisa. Instrução Normativa nº 211, de 1º de março de 2023 (aditivos alimentares e coadjuvantes de tecnologia), e alterações.",
+      "link": "https://www.legisweb.com.br/legislacao/?id=443023",
+      "data_consulta": "2026-12-04"
+    },
+    {
+      "id_fonte": "F03",
+      "referencia": "WHO/JECFA. Steviol glycosides – avaliações (IDA 0–4 mg/kg pc, expressa como esteviol).",
+      "link": "https://apps.who.int/food-additives-contaminants-jecfa-database/chemical.aspx?chemID=267",
+      "data_consulta": "2026-12-04"
+    },
+    {
+      "id_fonte": "F04",
+      "referencia": "EFSA Panel on Food Additives and Flavourings. Re-evaluation of sucralose (E 955) as a food additive (IDA de 15 mg/kg pc/dia mantida).",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12911467",
+      "data_consulta": "2026-12-04"
+    },
+    {
+      "id_fonte": "F05",
+      "referencia": "Anvisa proíbe alimento com ingrediente não autorizado (alulose), resolução publicada em 22/12/2025. Legismap.",
+      "link": "https://legismap.com.br/conteudos/artigos-e-noticias/anvisa-proibe-alimento-com-ingrediente-nao-autorizado",
+      "data_consulta": "2026-12-04"
+    },
+    {
+      "id_fonte": "F06",
+      "referencia": "Planilha ingredientes_sobremesas_light.xlsx, levantamento das colegas da Frente B (valores sem fonte conferida).",
+      "link": null,
+      "data_consulta": "2026-12-02"
+    },
+    {
+      "id_fonte": "F07",
+      "referencia": "Codex Alimentarius. Class Names and the International Numbering System for Food Additives (CXG 36-1989).",
+      "link": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/guidelines/en/",
+      "data_consulta": "a conferir"
+    },
+    {
+      "id_fonte": "F08",
+      "referencia": "BRASIL. MAPA. Instrução Normativa SDA nº 72, de 24 de julho de 2020 – RTIQ de sobremesa láctea.",
+      "link": "https://wp.ufpel.edu.br/inspleite/files/2020/07/INSTRU%C3%87%C3%83O-NORMATIVA-N%C2%BA-72-DE-24-DE-JULHO-DE-2020-DOU-Imprensa-Nacional.pdf",
+      "data_consulta": "2026-12-04"
+    },
+    {
+      "id_fonte": "F09",
+      "referencia": "Planilha de formulações de artigos científicos da Frente B (Hosseinipour et al., 2024; Hemmati et al., 2022; Morais et al., 2014; González-Tomás et al., 2009).",
+      "link": "https://docs.google.com/spreadsheets/d/1xVisumek7ATJErl3K_bfOO6QXja77GQoKlqysA5PcSc",
+      "data_consulta": "2026-12-04"
+    }
+  ]
+}

@@ -2,7 +2,8 @@
 
 from fastapi import APIRouter, Query
 
-from app.dados import DADOS_FORM, DADOS_ING, FORMULACOES, INGREDIENTES, contem
+from app.dados import (DADOS_FORM, DADOS_FUN, DADOS_ING, FORMULACOES, FUNCIONAIS, INGREDIENTES,
+                       INGREDIENTES_FDC, contem)
 
 router = APIRouter(tags=["Geral"])
 
@@ -12,10 +13,18 @@ def inicio():
     """Resumo dos dados disponíveis em cada parte da API."""
     return {
         "ingredientes": {
-            "fonte": "FoodData Central (USDA), domínio público",
             "total": len(INGREDIENTES),
-            "gerado_em": DADOS_ING.get("gerado_em"),
-            "regra_de_juncao": DADOS_ING.get("regra_de_juncao"),
+            "foodData_central": {
+                "fonte": "FoodData Central (USDA), domínio público",
+                "total": len(INGREDIENTES_FDC),
+                "gerado_em": DADOS_ING.get("gerado_em"),
+                "regra_de_juncao": DADOS_ING.get("regra_de_juncao"),
+            },
+            "fichas_de_ingredientes_funcionais": {
+                "total": len(FUNCIONAIS),
+                "gerado_em": DADOS_FUN.get("gerado_em"),
+                "observacao": DADOS_FUN.get("observacao"),
+            },
         },
         "formulacoes": {
             "total": len(FORMULACOES),
@@ -37,5 +46,6 @@ def listar_fontes(base: str | None = Query(None, description="Ex.: FoodData, Ope
         for f in registro["fontes"]:
             fontes.append({"registro_id": registro["id"], "registro": registro["nome"], **f})
     if base:
-        fontes = [f for f in fontes if contem(base, f.get("base"), f.get("tipo"))]
+        fontes = [f for f in fontes
+                  if contem(base, f.get("base"), f.get("tipo"), f.get("referencia"))]
     return {"total": len(fontes), "fontes": fontes}

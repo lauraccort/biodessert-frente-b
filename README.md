@@ -14,11 +14,12 @@ app/                      API (FastAPI)
   routes/                 rotas: geral, ingredientes e formulações
 scripts/
   extracao/               fdc.py, off.py e foodb.py: extraem as bases para data/raw
-  gerar_json/             ingredientes_fdc.py e formulacoes.py: geram os JSONs em data/processed
+  gerar_json/             ingredientes_fdc.py, formulacoes.py e ingredientes_funcionais.py: geram os JSONs em data/processed
   analises/               comparacao_fdc_foodb.py: verifica a origem dos valores do FooDB
 data/
   raw/                    saídas das extrações (fdc, off, foodb)
   artigos/                planilha de formulações extraídas de artigos
+  funcionais/             fichas de ingredientes funcionais fora do FDC (polióis, edulcorantes, fibras, gomas)
   processed/              JSONs lidos pela API
 docs/                     materiais de apoio (lista de nutrientes para curadoria)
 tests/                    testes automáticos da API
@@ -78,6 +79,7 @@ A API do Open Food Facts é instável; para extrações grandes, a plataforma re
 ```powershell
 python scripts/gerar_json/ingredientes_fdc.py
 python scripts/gerar_json/formulacoes.py
+python scripts/gerar_json/ingredientes_funcionais.py
 ```
 
 Depois, reinicie a API.

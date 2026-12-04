@@ -3,7 +3,7 @@
 import json
 import unicodedata
 
-from app.config import ARQUIVO_FORMULACOES, ARQUIVO_INGREDIENTES
+from app.config import ARQUIVO_FORMULACOES, ARQUIVO_FUNCIONAIS, ARQUIVO_INGREDIENTES
 
 
 def carregar(caminho, chave):
@@ -16,7 +16,15 @@ def carregar(caminho, chave):
     return dados, dados.get(chave, [])
 
 
-DADOS_ING, INGREDIENTES = carregar(ARQUIVO_INGREDIENTES, "ingredientes")
+DADOS_ING, INGREDIENTES_FDC = carregar(ARQUIVO_INGREDIENTES, "ingredientes")
+DADOS_FUN, FUNCIONAIS = carregar(ARQUIVO_FUNCIONAIS, "ingredientes_funcionais")
+
+# Os dois conjuntos ficam em arquivos separados (FDC é extraído automaticamente; as fichas são
+# curadas numa planilha), mas a API mostra todos juntos. O campo "origem" diz de onde veio cada um.
+ORIGEM_FDC = "FoodData Central"
+ORIGEM_FICHA = "ficha de ingrediente funcional"
+INGREDIENTES = ([dict(i, origem=ORIGEM_FDC) for i in INGREDIENTES_FDC]
+                + [dict(i, origem=ORIGEM_FICHA) for i in FUNCIONAIS])
 DADOS_FORM, FORMULACOES = carregar(ARQUIVO_FORMULACOES, "formulacoes")
 
 
