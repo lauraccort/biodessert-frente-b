@@ -32,12 +32,14 @@ FORMULACOES = {
          "ingredientes": [{"texto": "leite", "quantidade": None}],
          "aditivos": [{"codigo": "E407", "nome": "Carragena", "funcao": "espessante/gelificante"}],
          "fontes": [{"base": "Open Food Facts"}]},
-        {"id": "FORM-FDC-2", "nome": "CHOCOLATE PUDDING", "marca": "Marca B", "tipo_produto": "pudding",
+        {"id": "FORM-FDC-2", "nome": "CHOCOLATE PUDDING", "marca": "Marca B", "tipo_produto": "sobremesa láctea",
+         "subtipo_produto": "pudim",
          "tipo_fonte": "produto comercial", "base": "FoodData Central (Branded)", "nivel_detalhe": "qualitativo",
          "ingredientes": [{"texto": "MILK", "quantidade": None}],
          "aditivos": [{"codigo": None, "nome": "carragena", "funcao": "espessante/gelificante"}],
          "fontes": [{"base": "FoodData Central (Branded)"}]},
-        {"id": "FORM-ART-X", "nome": "Mousse com inulina", "marca": None, "tipo_produto": "mousse",
+        {"id": "FORM-ART-X", "nome": "Mousse com inulina", "marca": None, "tipo_produto": "sobremesa láctea",
+         "subtipo_produto": "mousse",
          "tipo_fonte": "artigo científico", "base": None, "nivel_detalhe": "quantitativo",
          "ingredientes": [{"texto": "Inulina", "quantidade": 4, "funcao_no_produto": "fibra/prebiótico"}],
          "aditivos": [], "fontes": [{"tipo": "artigo", "doi": "10.0000/teste"}]},
@@ -73,6 +75,12 @@ class TestAPI(unittest.TestCase):
     def test_formulacoes_por_nivel(self):
         r = cliente.get("/formulacoes", params={"nivel_detalhe": "quantitativo"})
         self.assertEqual([f["id"] for f in r.json()["formulacoes"]], ["FORM-ART-X"])
+
+    def test_tipo_produto_busca_tipo_e_subtipo(self):
+        r = cliente.get("/formulacoes", params={"tipo_produto": "pudim"})
+        self.assertEqual([f["id"] for f in r.json()["formulacoes"]], ["FORM-FDC-2"])
+        r = cliente.get("/formulacoes", params={"tipo_produto": "sobremesa lactea"})
+        self.assertEqual(r.json()["total"], 3)
 
     def test_funcao_busca_aditivo_e_ingrediente(self):
         r = cliente.get("/formulacoes", params={"funcao": "prebiótico"})

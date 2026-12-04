@@ -6,8 +6,8 @@
     "quantitativo": "todos os ingredientes com quantidade (em geral, artigos)",
     "sem lista de ingredientes": "produto sem ingredientes informados na base"
   },
-  "observacao": "Percentuais estimados pelo Open Food Facts são cálculos da plataforma e não contam como quantidade. Culturas citadas em rótulos não comprovam efeito probiótico.",
-  "gerado_em": "2026-11-30",
+  "observacao": "Percentuais estimados pelo Open Food Facts são cálculos da plataforma e não contam como quantidade. Culturas citadas em rótulos não comprovam efeito probiótico. tipo_produto segue as categorias da legislação brasileira de produtos lácteos; base_legal indica a norma da categoria, mas o DataHub não verifica se o produto a cumpre, e origem_classificacao diz de onde veio a categoria (nos produtos estrangeiros, é só uma equivalência aproximada).",
+  "gerado_em": "2026-12-04",
   "total": 122,
   "resumo": {
     "Open Food Facts | sem lista de ingredientes": 5,
@@ -20,6 +20,9 @@
       "nome": "Mousse de Chocolate Branco Galak com Cobertura de Chocolate, Negresco e Café especial Mais1",
       "marca": "Mais1.Café",
       "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "mousse",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "estimada pelo nome ou pela marca",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -58,7 +61,10 @@
       "id": "FORM-OFF-7891025115656",
       "nome": "yoPro Chocolate 15g",
       "marca": "Danone",
-      "tipo_produto": "iogurte",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "proteico",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "estimada pelo nome ou pela marca",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -259,7 +265,10 @@
       "id": "FORM-OFF-7894321722016",
       "nome": "Toddynho sabor Chocolate",
       "marca": "Toddynho",
-      "tipo_produto": "bebida láctea",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "estimada pelo nome ou pela marca",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -436,6 +445,9 @@
       "nome": "cappuccino clássi",
       "marca": "3 corações",
       "tipo_produto": "não identificado",
+      "subtipo_produto": null,
+      "base_legal": null,
+      "origem_classificacao": "estimada pelo nome ou pela marca",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -596,6 +608,9 @@
       "nome": "Bebida Láctea Uht Chocolate Pirakids Caixa 200ml",
       "marca": "Piracanjuba Pira Kids",
       "tipo_produto": "bebida láctea",
+      "subtipo_produto": null,
+      "base_legal": "Portaria SDA/MAPA nº 1.174/2024 (RTIQ de bebida láctea)",
+      "origem_classificacao": "denominação no nome do produto (Brasil)",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -857,6 +872,9 @@
       "nome": "Bebida Láctea Uht Sabor Chocolate 200ml Italac",
       "marca": "ITALAC",
       "tipo_produto": "bebida láctea",
+      "subtipo_produto": null,
+      "base_legal": "Portaria SDA/MAPA nº 1.174/2024 (RTIQ de bebida láctea)",
+      "origem_classificacao": "denominação no nome do produto (Brasil)",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -895,7 +913,10 @@
       "id": "FORM-OFF-7891025115649",
       "nome": "Bebida Láctea Uht Coco Com Batata Doce Zero Lactose Yopro 15g High Protein Caixa 250ml",
       "marca": "YoPRO",
-      "tipo_produto": "iogurte",
+      "tipo_produto": "bebida láctea",
+      "subtipo_produto": "proteico",
+      "base_legal": "Portaria SDA/MAPA nº 1.174/2024 (RTIQ de bebida láctea)",
+      "origem_classificacao": "denominação no nome do produto (Brasil)",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -934,7 +955,10 @@
       "id": "FORM-OFF-7891097103643",
       "nome": "IOGURTE BATAVO PENSÉ ZERO MORANGO 1,15KG",
       "marca": "Batavo",
-      "tipo_produto": "iogurte",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "denominação no nome do produto (Brasil)",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -1044,7 +1068,10 @@
       "id": "FORM-OFF-7898215153207",
       "nome": "Bebida Whey Frutas Vermelhas Zero Lactose",
       "marca": "PIRACANJUBA",
-      "tipo_produto": "bebida láctea",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "estimada pelo nome ou pela marca",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -1200,7 +1227,10 @@
       "id": "FORM-OFF-7891025118978",
       "nome": "yoPro 250ml 25g prot chocolate",
       "marca": "Danone",
-      "tipo_produto": "iogurte",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "proteico",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "estimada pelo nome ou pela marca",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -1391,7 +1421,10 @@
       "id": "FORM-OFF-7896224836098",
       "nome": "alimento achocolatado em pó instantâneo chocolatto",
       "marca": "3 corações",
-      "tipo_produto": "bebida láctea",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "estimada pelo nome ou pela marca",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -1491,7 +1524,10 @@
       "id": "FORM-OFF-7891025124177",
       "nome": "Corpus Morango Triplo Zero",
       "marca": "Danone",
-      "tipo_produto": "iogurte",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "estimada pelo nome ou pela marca",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -1603,6 +1639,9 @@
       "nome": "Bebida Láctea UHT 250ml Vigor Doce de Leite",
       "marca": "Vigor Viv",
       "tipo_produto": "bebida láctea",
+      "subtipo_produto": null,
+      "base_legal": "Portaria SDA/MAPA nº 1.174/2024 (RTIQ de bebida láctea)",
+      "origem_classificacao": "denominação no nome do produto (Brasil)",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -1893,7 +1932,10 @@
       "id": "FORM-OFF-7896060042240",
       "nome": "Bebida à Base de Leite Fermentado com Fibras Turma da Mônica",
       "marca": "WOW!",
-      "tipo_produto": "leite/bebida fermentada",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "leite fermentado",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "denominação no nome do produto (Brasil)",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -2003,7 +2045,10 @@
       "id": "FORM-OFF-7891164028695",
       "nome": "Bebida láctea fermentada morango",
       "marca": "Aurora",
-      "tipo_produto": "leite/bebida fermentada",
+      "tipo_produto": "bebida láctea",
+      "subtipo_produto": null,
+      "base_legal": "Portaria SDA/MAPA nº 1.174/2024 (RTIQ de bebida láctea)",
+      "origem_classificacao": "denominação no nome do produto (Brasil)",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -2164,7 +2209,10 @@
       "id": "FORM-OFF-7891097000126",
       "nome": "Iogurte integral com preparado de abacaxi",
       "marca": "Batavo",
-      "tipo_produto": "iogurte",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "denominação no nome do produto (Brasil)",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -2300,7 +2348,10 @@
       "id": "FORM-OFF-7891025124030",
       "nome": "Activia Triplo Zero - Morango",
       "marca": "Danone",
-      "tipo_produto": "iogurte",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "estimada pelo nome ou pela marca",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -2426,7 +2477,10 @@
       "id": "FORM-OFF-7891097104770",
       "nome": "Iogurte com creme e preparado de fruta sabor baunilha com raspas de chocolate",
       "marca": "Batavo",
-      "tipo_produto": "iogurte",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "denominação no nome do produto (Brasil)",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -2572,7 +2626,10 @@
       "id": "FORM-OFF-7891097106125",
       "nome": "Wheyfit de abacate",
       "marca": "Parmalat",
-      "tipo_produto": "bebida láctea",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "estimada pelo nome ou pela marca",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -2611,7 +2668,10 @@
       "id": "FORM-OFF-7891097102936",
       "nome": "Iogurte de Jabuticaba Batavo",
       "marca": "Batavo",
-      "tipo_produto": "iogurte",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "denominação no nome do produto (Brasil)",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -2650,7 +2710,10 @@
       "id": "FORM-OFF-7898014852813",
       "nome": "Leite fermentado desnatado com preparado de fruta sabor baunilha",
       "marca": "Unibaby",
-      "tipo_produto": "leite/bebida fermentada",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "leite fermentado",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "denominação no nome do produto (Brasil)",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -2801,7 +2864,10 @@
       "id": "FORM-OFF-7898064011659",
       "nome": "YoBem whey banana",
       "marca": "Betânia",
-      "tipo_produto": "iogurte",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "proteico",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "estimada pelo nome ou pela marca",
       "tipo_fonte": "produto comercial",
       "base": "Open Food Facts",
       "mercado": "Brasil",
@@ -2997,7 +3063,10 @@
       "id": "FORM-FDC-2068836",
       "nome": "PUDDING",
       "marca": "TRIKO",
-      "tipo_produto": "pudding",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "pudim",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -3139,7 +3208,7 @@
           "identificador": 2068836,
           "codigo_barras": "4710174104751",
           "link": "https://fdc.nal.usda.gov/food-details/2068836/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -3148,7 +3217,10 @@
       "id": "FORM-FDC-1935656",
       "nome": "PUDDING, REDUCED CALORIE PUDDING, VANILLA",
       "marca": "SNACK PACK",
-      "tipo_produto": "pudding",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "pudim",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -3355,7 +3427,7 @@
           "identificador": 1935656,
           "codigo_barras": "027000413661",
           "link": "https://fdc.nal.usda.gov/food-details/1935656/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -3364,7 +3436,10 @@
       "id": "FORM-FDC-2573562",
       "nome": "TROPICAL PUDDING MERMAID SPLASHES, TROPICAL PUDDING",
       "marca": "SNACK PACK",
-      "tipo_produto": "pudding",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "pudim",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -3616,7 +3691,7 @@
           "identificador": 2573562,
           "codigo_barras": "027000002179",
           "link": "https://fdc.nal.usda.gov/food-details/2573562/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -3625,7 +3700,10 @@
       "id": "FORM-FDC-468054",
       "nome": "CHOCOLATE PUDDING",
       "marca": "LAGANINI",
-      "tipo_produto": "pudding",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "pudim",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -3727,7 +3805,7 @@
           "identificador": 468054,
           "codigo_barras": "3870007052701",
           "link": "https://fdc.nal.usda.gov/food-details/468054/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -3736,7 +3814,10 @@
       "id": "FORM-FDC-2064404",
       "nome": "CHOCOLATE PUDDING",
       "marca": "HARRY'S FRESH FOODS",
-      "tipo_produto": "pudding",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "pudim",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -3853,7 +3934,7 @@
           "identificador": 2064404,
           "codigo_barras": "018053193822",
           "link": "https://fdc.nal.usda.gov/food-details/2064404/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -3862,7 +3943,10 @@
       "id": "FORM-FDC-2092846",
       "nome": "CHOCOLATE PUDDING",
       "marca": "MEMBER'S MARK",
-      "tipo_produto": "pudding",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "pudim",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -4014,7 +4098,7 @@
           "identificador": 2092846,
           "codigo_barras": "078742179285",
           "link": "https://fdc.nal.usda.gov/food-details/2092846/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -4023,7 +4107,10 @@
       "id": "FORM-FDC-1944388",
       "nome": "CHOCOLATE PUDDING",
       "marca": "NATURE'S CHILD",
-      "tipo_produto": "pudding",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "pudim",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -4150,7 +4237,7 @@
           "identificador": 1944388,
           "codigo_barras": "812161010749",
           "link": "https://fdc.nal.usda.gov/food-details/1944388/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -4159,7 +4246,10 @@
       "id": "FORM-FDC-2121745",
       "nome": "CHOCOLATE PUDDING",
       "marca": "ESSENTIAL EVERYDAY",
-      "tipo_produto": "pudding",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "pudim",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -4281,7 +4371,7 @@
           "identificador": 2121745,
           "codigo_barras": "041303009475",
           "link": "https://fdc.nal.usda.gov/food-details/2121745/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -4290,7 +4380,10 @@
       "id": "FORM-FDC-510941",
       "nome": "CHOCOLATE PUDDING",
       "marca": "H.J.Heinz Foods UK Limited",
-      "tipo_produto": "pudding",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "pudim",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -4427,7 +4520,7 @@
           "identificador": 510941,
           "codigo_barras": "5000157067678",
           "link": "https://fdc.nal.usda.gov/food-details/510941/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -4436,7 +4529,10 @@
       "id": "FORM-FDC-1891894",
       "nome": "CHOCOLATE PUDDING",
       "marca": "D'SABOR",
-      "tipo_produto": "pudding",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "pudim",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -4583,7 +4679,7 @@
           "identificador": 1891894,
           "codigo_barras": "010596301436",
           "link": "https://fdc.nal.usda.gov/food-details/1891894/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -4592,7 +4688,10 @@
       "id": "FORM-FDC-2500426",
       "nome": "FLAN DESSERT MIX, FLAN",
       "marca": "ROYAL",
-      "tipo_produto": "flan",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "flan",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -4694,7 +4793,7 @@
           "identificador": 2500426,
           "codigo_barras": "041617480502",
           "link": "https://fdc.nal.usda.gov/food-details/2500426/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -4703,7 +4802,10 @@
       "id": "FORM-FDC-2103227",
       "nome": "FLAN DE COCO COCONUT FLAN",
       "marca": "TROPICAL",
-      "tipo_produto": "flan",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "flan",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -4910,7 +5012,7 @@
           "identificador": 2103227,
           "codigo_barras": "027568049265",
           "link": "https://fdc.nal.usda.gov/food-details/2103227/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -4919,7 +5021,10 @@
       "id": "FORM-FDC-2008883",
       "nome": "CARAMEL FLAN",
       "marca": "RAYMUNDO'S",
-      "tipo_produto": "flan",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "flan",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -5096,7 +5201,7 @@
           "identificador": 2008883,
           "codigo_barras": "033456050084",
           "link": "https://fdc.nal.usda.gov/food-details/2008883/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -5105,7 +5210,10 @@
       "id": "FORM-FDC-2475522",
       "nome": "CARAMEL FLAN",
       "marca": "RAYMUNDO'S",
-      "tipo_produto": "flan",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "flan",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -5282,7 +5390,7 @@
           "identificador": 2475522,
           "codigo_barras": "633456050185",
           "link": "https://fdc.nal.usda.gov/food-details/2475522/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -5291,7 +5399,10 @@
       "id": "FORM-FDC-2068774",
       "nome": "CARAMEL FLAN",
       "marca": "REINA",
-      "tipo_produto": "flan",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "flan",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -5443,7 +5554,7 @@
           "identificador": 2068774,
           "codigo_barras": "859949003067",
           "link": "https://fdc.nal.usda.gov/food-details/2068774/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -5452,7 +5563,10 @@
       "id": "FORM-FDC-2008550",
       "nome": "CARAMEL FLAN",
       "marca": "LA FE",
-      "tipo_produto": "flan",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "flan",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -5629,7 +5743,7 @@
           "identificador": 2008550,
           "codigo_barras": "023545402771",
           "link": "https://fdc.nal.usda.gov/food-details/2008550/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -5638,7 +5752,10 @@
       "id": "FORM-FDC-1896010",
       "nome": "CARAMEL FLAN",
       "marca": "MARIE MORIN",
-      "tipo_produto": "flan",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "flan",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -5755,7 +5872,7 @@
           "identificador": 1896010,
           "codigo_barras": "882990140788",
           "link": "https://fdc.nal.usda.gov/food-details/1896010/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -5764,7 +5881,10 @@
       "id": "FORM-FDC-2076791",
       "nome": "CHEESE FLAN",
       "marca": "REINA",
-      "tipo_produto": "flan",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "flan",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -5921,7 +6041,7 @@
           "identificador": 2076791,
           "codigo_barras": "859949003050",
           "link": "https://fdc.nal.usda.gov/food-details/2076791/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -5930,7 +6050,10 @@
       "id": "FORM-FDC-2076792",
       "nome": "COCONUT FLAN",
       "marca": "REINA",
-      "tipo_produto": "flan",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "flan",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -6041,7 +6164,7 @@
           "identificador": 2076792,
           "codigo_barras": "859949003074",
           "link": "https://fdc.nal.usda.gov/food-details/2076792/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -6050,7 +6173,10 @@
       "id": "FORM-FDC-2076789",
       "nome": "COFFEE FLAN",
       "marca": "REINA",
-      "tipo_produto": "flan",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "flan",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -6177,7 +6303,7 @@
           "identificador": 2076789,
           "codigo_barras": "859949003043",
           "link": "https://fdc.nal.usda.gov/food-details/2076789/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -6186,7 +6312,10 @@
       "id": "FORM-FDC-516227",
       "nome": "CUSTARD",
       "marca": "LEBANON VALLEY",
-      "tipo_produto": "custard",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "creme (custard)",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -6243,7 +6372,7 @@
           "identificador": 516227,
           "codigo_barras": "783963001450",
           "link": "https://fdc.nal.usda.gov/food-details/516227/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -6252,7 +6381,10 @@
       "id": "FORM-FDC-2416875",
       "nome": "CUSTARD PASTRIES, CUSTARD",
       "marca": "AKROPOLIS",
-      "tipo_produto": "custard",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "creme (custard)",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -6419,7 +6551,7 @@
           "identificador": 2416875,
           "codigo_barras": "184522000363",
           "link": "https://fdc.nal.usda.gov/food-details/2416875/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -6428,7 +6560,10 @@
       "id": "FORM-FDC-2494813",
       "nome": "CARAMEL CUSTARD CAJETA, CARAMEL CUSTARD",
       "marca": "CONGELLI",
-      "tipo_produto": "custard",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "creme (custard)",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -6560,7 +6695,7 @@
           "identificador": 2494813,
           "codigo_barras": "013343082718",
           "link": "https://fdc.nal.usda.gov/food-details/2494813/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -6569,7 +6704,10 @@
       "id": "FORM-FDC-2543697",
       "nome": "CORNSTARCH CUSTARD NATILLA, CORNSTARCH CUSTARD",
       "marca": "SU SABOR",
-      "tipo_produto": "custard",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "creme (custard)",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -6636,7 +6774,7 @@
           "identificador": 2543697,
           "codigo_barras": "7707353200448",
           "link": "https://fdc.nal.usda.gov/food-details/2543697/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -6645,7 +6783,10 @@
       "id": "FORM-FDC-1917922",
       "nome": "CARAMEL CUSTARD",
       "marca": "SHARON'S SWEETS",
-      "tipo_produto": "custard",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "creme (custard)",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -6777,7 +6918,7 @@
           "identificador": 1917922,
           "codigo_barras": "854654001063",
           "link": "https://fdc.nal.usda.gov/food-details/1917922/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -6786,7 +6927,10 @@
       "id": "FORM-FDC-1917838",
       "nome": "CARAMEL CUSTARD",
       "marca": "SHARON'S SWEETS",
-      "tipo_produto": "custard",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "creme (custard)",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -6918,7 +7062,7 @@
           "identificador": 1917838,
           "codigo_barras": "860839000332",
           "link": "https://fdc.nal.usda.gov/food-details/1917838/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -6927,7 +7071,10 @@
       "id": "FORM-FDC-1913027",
       "nome": "CUSTARD, VANILLA",
       "marca": "DAVID'S FAMOUS GOURMET",
-      "tipo_produto": "custard",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "creme (custard)",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -7034,7 +7181,7 @@
           "identificador": 1913027,
           "codigo_barras": "854217005002",
           "link": "https://fdc.nal.usda.gov/food-details/1913027/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -7043,7 +7190,10 @@
       "id": "FORM-FDC-2541329",
       "nome": "HOLIDAY CUSTARD",
       "marca": "PRAIRIE FARMS",
-      "tipo_produto": "custard",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "creme (custard)",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -7215,7 +7365,7 @@
           "identificador": 2541329,
           "codigo_barras": "072730273573",
           "link": "https://fdc.nal.usda.gov/food-details/2541329/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -7224,7 +7374,10 @@
       "id": "FORM-FDC-2486615",
       "nome": "LEMON CUSTARD ICE CREAM, LEMON CUSTARD",
       "marca": "FALK'S",
-      "tipo_produto": "custard",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "creme (custard)",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -7386,7 +7539,7 @@
           "identificador": 2486615,
           "codigo_barras": "070494116280",
           "link": "https://fdc.nal.usda.gov/food-details/2486615/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -7395,7 +7548,10 @@
       "id": "FORM-FDC-2486219",
       "nome": "APPLE CUSTARD WHOLE MILK YOGURT, APPLE CUSTARD",
       "marca": "ANDERSON ERICKSON DAIRY",
-      "tipo_produto": "custard",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "creme (custard)",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -7632,7 +7788,7 @@
           "identificador": 2486219,
           "codigo_barras": "071043009787",
           "link": "https://fdc.nal.usda.gov/food-details/2486219/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -7641,7 +7797,10 @@
       "id": "FORM-FDC-381715",
       "nome": "MOUSSE",
       "marca": "DR. OETKER",
-      "tipo_produto": "mousse",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "mousse",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -7873,7 +8032,7 @@
           "identificador": 381715,
           "codigo_barras": "056336022407",
           "link": "https://fdc.nal.usda.gov/food-details/381715/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -7882,7 +8041,10 @@
       "id": "FORM-FDC-1863369",
       "nome": "CHOCOLATE MOUSSE",
       "marca": "HAPPY DAY",
-      "tipo_produto": "mousse",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "mousse",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -7929,7 +8091,7 @@
           "identificador": 1863369,
           "codigo_barras": "855516001153",
           "link": "https://fdc.nal.usda.gov/food-details/1863369/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -7938,7 +8100,10 @@
       "id": "FORM-FDC-1958832",
       "nome": "CHOCOLATE MOUSSE ORGANIC GELATO, CHOCOLATE MOUSSE",
       "marca": "TALENTI",
-      "tipo_produto": "mousse",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "mousse",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -8095,7 +8260,7 @@
           "identificador": 1958832,
           "codigo_barras": "186852001164",
           "link": "https://fdc.nal.usda.gov/food-details/1958832/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -8104,7 +8269,10 @@
       "id": "FORM-FDC-2563976",
       "nome": "IRRESISTIBLE RASPBERRY MOUSSE YOGURT, RASPBERRY MOUSSE",
       "marca": "OIKOS",
-      "tipo_produto": "mousse",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "mousse",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -8256,7 +8424,7 @@
           "identificador": 2563976,
           "codigo_barras": "0036632027757",
           "link": "https://fdc.nal.usda.gov/food-details/2563976/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -8265,7 +8433,10 @@
       "id": "FORM-FDC-2214646",
       "nome": "CHOCOLATE MOUSSE PROBIOTIC COCONUT YOGURT, CHOCOLATE MOUSSE",
       "marca": "THE COCONUT CULT",
-      "tipo_produto": "mousse",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "mousse",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -8336,7 +8507,7 @@
           "identificador": 2214646,
           "codigo_barras": "850007391058",
           "link": "https://fdc.nal.usda.gov/food-details/2214646/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -8345,7 +8516,10 @@
       "id": "FORM-FDC-2663709",
       "nome": "CHOCOLATE MOUSSE PROBIOTIC COCONUT YOGURT, CHOCOLATE MOUSSE",
       "marca": "THE COCONUT CULT",
-      "tipo_produto": "mousse",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "mousse",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -8416,7 +8590,7 @@
           "identificador": 2663709,
           "codigo_barras": "850007391126",
           "link": "https://fdc.nal.usda.gov/food-details/2663709/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -8425,7 +8599,10 @@
       "id": "FORM-FDC-2289846",
       "nome": "CHOCOLATE MOUSSE, CHOCOLATE",
       "marca": "HT TRADERS",
-      "tipo_produto": "mousse",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "mousse",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -8492,7 +8669,7 @@
           "identificador": 2289846,
           "codigo_barras": "072036709936",
           "link": "https://fdc.nal.usda.gov/food-details/2289846/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -8501,7 +8678,10 @@
       "id": "FORM-FDC-1909605",
       "nome": "CHEESECAKE MOUSSE MIX",
       "marca": "SANS SUCRE",
-      "tipo_produto": "mousse",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "mousse",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -8658,7 +8838,7 @@
           "identificador": 1909605,
           "codigo_barras": "073347355034",
           "link": "https://fdc.nal.usda.gov/food-details/1909605/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -8667,7 +8847,10 @@
       "id": "FORM-FDC-2071872",
       "nome": "CHOCOLATE MOUSSE CHEESECAKE",
       "marca": "THE CHEESECAKE FACTORY",
-      "tipo_produto": "mousse",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "mousse",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -8883,7 +9066,7 @@
           "identificador": 2071872,
           "codigo_barras": "785397010077",
           "link": "https://fdc.nal.usda.gov/food-details/2071872/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -8892,7 +9075,10 @@
       "id": "FORM-FDC-2189824",
       "nome": "CHOCOLATE MOUSSE, CHOCOLATE",
       "marca": "MARKETSIDE",
-      "tipo_produto": "mousse",
+      "tipo_produto": "sobremesa láctea",
+      "subtipo_produto": "mousse",
+      "base_legal": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -9303,7 +9489,7 @@
           "identificador": 2189824,
           "codigo_barras": "681131277914",
           "link": "https://fdc.nal.usda.gov/food-details/2189824/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -9312,7 +9498,10 @@
       "id": "FORM-FDC-463067",
       "nome": "YOGURT",
       "marca": "Agri-Service LLC",
-      "tipo_produto": "yogurt",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -9458,7 +9647,7 @@
           "identificador": 463067,
           "codigo_barras": "802630159819",
           "link": "https://fdc.nal.usda.gov/food-details/463067/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -9467,7 +9656,10 @@
       "id": "FORM-FDC-2554062",
       "nome": "YOGURT",
       "marca": "ERIVAN",
-      "tipo_produto": "yogurt",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -9527,7 +9719,7 @@
           "identificador": 2554062,
           "codigo_barras": "786012004549",
           "link": "https://fdc.nal.usda.gov/food-details/2554062/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -9536,7 +9728,10 @@
       "id": "FORM-FDC-2185701",
       "nome": "NONFAT YOGURT, NONFAT YOGURT",
       "marca": "DANNON",
-      "tipo_produto": "yogurt",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -9766,7 +9961,7 @@
           "identificador": 2185701,
           "codigo_barras": "036632027238",
           "link": "https://fdc.nal.usda.gov/food-details/2185701/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -9775,7 +9970,10 @@
       "id": "FORM-FDC-2185737",
       "nome": "NONFAT YOGURT, NONFAT YOGURT",
       "marca": "DANNON",
-      "tipo_produto": "yogurt",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -9987,7 +10185,7 @@
           "identificador": 2185737,
           "codigo_barras": "036632036964",
           "link": "https://fdc.nal.usda.gov/food-details/2185737/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -9996,7 +10194,10 @@
       "id": "FORM-FDC-2622900",
       "nome": "YOGURT FLAVORED DRINK, YOGURT",
       "marca": "YOGU TIME",
-      "tipo_produto": "yogurt",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -10143,7 +10344,7 @@
           "identificador": 2622900,
           "codigo_barras": "070516900064",
           "link": "https://fdc.nal.usda.gov/food-details/2622900/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -10152,7 +10353,10 @@
       "id": "FORM-FDC-2554142",
       "nome": "BERRY YOGURT PARFAIT, BERRY YOGURT",
       "marca": null,
-      "tipo_produto": "yogurt",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -10209,7 +10413,7 @@
           "identificador": 2554142,
           "codigo_barras": "810035182974",
           "link": "https://fdc.nal.usda.gov/food-details/2554142/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -10218,7 +10422,10 @@
       "id": "FORM-FDC-2638024",
       "nome": "STRAWBERRY YOGURT PARFAIT, STRAWBERRY YOGURT",
       "marca": "MEIJER",
-      "tipo_produto": "yogurt",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -10290,7 +10497,7 @@
           "identificador": 2638024,
           "codigo_barras": "713733097765",
           "link": "https://fdc.nal.usda.gov/food-details/2638024/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -10299,7 +10506,10 @@
       "id": "FORM-FDC-2638025",
       "nome": "STRAWBERRY YOGURT PARFAIT, STRAWBERRY YOGURT",
       "marca": "MEIJER",
-      "tipo_produto": "yogurt",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -10371,7 +10581,7 @@
           "identificador": 2638025,
           "codigo_barras": "713733097840",
           "link": "https://fdc.nal.usda.gov/food-details/2638025/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -10380,7 +10590,10 @@
       "id": "FORM-FDC-2638022",
       "nome": "VANILLA YOGURT PARFAIT, VANILLA YOGURT",
       "marca": "MEIJER",
-      "tipo_produto": "yogurt",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -10452,7 +10665,7 @@
           "identificador": 2638022,
           "codigo_barras": "713733097574",
           "link": "https://fdc.nal.usda.gov/food-details/2638022/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -10461,7 +10674,10 @@
       "id": "FORM-FDC-2638023",
       "nome": "VANILLA YOGURT PARFAIT, VANILLA YOGURT",
       "marca": "MEIJER",
-      "tipo_produto": "yogurt",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "iogurte",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -10533,7 +10749,7 @@
           "identificador": 2638023,
           "codigo_barras": "713733097598",
           "link": "https://fdc.nal.usda.gov/food-details/2638023/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -10542,7 +10758,10 @@
       "id": "FORM-FDC-2090546",
       "nome": "KEFIR",
       "marca": "CUPFUL",
-      "tipo_produto": "kefir",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "kefir",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -10678,7 +10897,7 @@
           "identificador": 2090546,
           "codigo_barras": "885963002021",
           "link": "https://fdc.nal.usda.gov/food-details/2090546/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -10687,7 +10906,10 @@
       "id": "FORM-FDC-2213144",
       "nome": "APOLLO KEFIR",
       "marca": "FRESH MADE",
-      "tipo_produto": "kefir",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "kefir",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -10757,7 +10979,7 @@
           "identificador": 2213144,
           "codigo_barras": "051511030291",
           "link": "https://fdc.nal.usda.gov/food-details/2213144/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -10766,7 +10988,10 @@
       "id": "FORM-FDC-2213143",
       "nome": "JEWISH KEFIR",
       "marca": "FRESH MADE",
-      "tipo_produto": "kefir",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "kefir",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -10836,7 +11061,7 @@
           "identificador": 2213143,
           "codigo_barras": "051511555787",
           "link": "https://fdc.nal.usda.gov/food-details/2213143/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -10845,7 +11070,10 @@
       "id": "FORM-FDC-2090268",
       "nome": "CREME KEFIR",
       "marca": "SIERRA NEVADA CHEESE COMPANY",
-      "tipo_produto": "kefir",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "kefir",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -11063,7 +11291,7 @@
           "identificador": 2090268,
           "codigo_barras": "687652153003",
           "link": "https://fdc.nal.usda.gov/food-details/2090268/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -11072,7 +11300,10 @@
       "id": "FORM-FDC-2129797",
       "nome": "KEFIR STARTER",
       "marca": "LIFEWAY",
-      "tipo_produto": "kefir",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "kefir",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -11122,7 +11353,7 @@
           "identificador": 2129797,
           "codigo_barras": "017077804066",
           "link": "https://fdc.nal.usda.gov/food-details/2129797/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -11131,7 +11362,10 @@
       "id": "FORM-FDC-1911292",
       "nome": "KEFIR, CHOCOLATE",
       "marca": "WALLABY ORGANIC",
-      "tipo_produto": "kefir",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "kefir",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -11391,7 +11625,7 @@
           "identificador": 1911292,
           "codigo_barras": "795709090079",
           "link": "https://fdc.nal.usda.gov/food-details/1911292/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -11400,7 +11634,10 @@
       "id": "FORM-FDC-2616006",
       "nome": "PLAIN KEFIR",
       "marca": "LA YOGURT",
-      "tipo_produto": "kefir",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "kefir",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -11492,7 +11729,7 @@
           "identificador": 2616006,
           "codigo_barras": "0053600106405",
           "link": "https://fdc.nal.usda.gov/food-details/2616006/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -11501,7 +11738,10 @@
       "id": "FORM-FDC-2065062",
       "nome": "PROBIOTIC KEFIR",
       "marca": "WEGMANS",
-      "tipo_produto": "kefir",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "kefir",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -11623,7 +11863,7 @@
           "identificador": 2065062,
           "codigo_barras": "077890405185",
           "link": "https://fdc.nal.usda.gov/food-details/2065062/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -11632,7 +11872,10 @@
       "id": "FORM-FDC-2026538",
       "nome": "NATURAL KEFIR PLAIN",
       "marca": "GRACE HARBOR FARMS",
-      "tipo_produto": "kefir",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "kefir",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -11760,7 +12003,7 @@
           "identificador": 2026538,
           "codigo_barras": "835481004168",
           "link": "https://fdc.nal.usda.gov/food-details/2026538/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -11769,7 +12012,10 @@
       "id": "FORM-FDC-2050136",
       "nome": "PLAIN KEFIR, PLAIN",
       "marca": "GRACE HARBOR FARMS",
-      "tipo_produto": "kefir",
+      "tipo_produto": "leite fermentado",
+      "subtipo_produto": "kefir",
+      "base_legal": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -11829,7 +12075,7 @@
           "identificador": 2050136,
           "codigo_barras": "835481004090",
           "link": "https://fdc.nal.usda.gov/food-details/2050136/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -11838,7 +12084,10 @@
       "id": "FORM-FDC-2100807",
       "nome": "ICE CREAM",
       "marca": "GREAT VALUE",
-      "tipo_produto": "ice cream",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "sorvete",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -12070,7 +12319,7 @@
           "identificador": 2100807,
           "codigo_barras": "078742031880",
           "link": "https://fdc.nal.usda.gov/food-details/2100807/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -12079,7 +12328,10 @@
       "id": "FORM-FDC-2060018",
       "nome": "ICE CREAM",
       "marca": "CLOVER",
-      "tipo_produto": "ice cream",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "sorvete",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -12186,7 +12438,7 @@
           "identificador": 2060018,
           "codigo_barras": "070852993331",
           "link": "https://fdc.nal.usda.gov/food-details/2060018/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -12195,7 +12447,10 @@
       "id": "FORM-FDC-2111933",
       "nome": "ICE CREAM",
       "marca": "LITTLE BABY'S ICE CREAM",
-      "tipo_produto": "ice cream",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "sorvete",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -12347,7 +12602,7 @@
           "identificador": 2111933,
           "codigo_barras": "83715200950",
           "link": "https://fdc.nal.usda.gov/food-details/2111933/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -12356,7 +12611,10 @@
       "id": "FORM-FDC-2099906",
       "nome": "ICE CREAM",
       "marca": "GREAT VALUE",
-      "tipo_produto": "ice cream",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "sorvete",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -12598,7 +12856,7 @@
           "identificador": 2099906,
           "codigo_barras": "078742031903",
           "link": "https://fdc.nal.usda.gov/food-details/2099906/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -12607,7 +12865,10 @@
       "id": "FORM-FDC-2073764",
       "nome": "ICE CREAM",
       "marca": "HARRIS TEETER",
-      "tipo_produto": "ice cream",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "sorvete",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -12714,7 +12975,7 @@
           "identificador": 2073764,
           "codigo_barras": "072036709318",
           "link": "https://fdc.nal.usda.gov/food-details/2073764/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -12723,7 +12984,10 @@
       "id": "FORM-FDC-449781",
       "nome": "ICE CREAM",
       "marca": "Harris-Teeter Inc.",
-      "tipo_produto": "ice cream",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "sorvete",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -13025,7 +13289,7 @@
           "identificador": 449781,
           "codigo_barras": "072036020659",
           "link": "https://fdc.nal.usda.gov/food-details/449781/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -13034,7 +13298,10 @@
       "id": "FORM-FDC-449857",
       "nome": "ICE CREAM",
       "marca": "Harris-Teeter Inc.",
-      "tipo_produto": "ice cream",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "sorvete",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -13246,7 +13513,7 @@
           "identificador": 449857,
           "codigo_barras": "072036981103",
           "link": "https://fdc.nal.usda.gov/food-details/449857/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -13255,7 +13522,10 @@
       "id": "FORM-FDC-2078494",
       "nome": "ICE CREAM",
       "marca": "DE GOOD & LISH",
-      "tipo_produto": "ice cream",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "sorvete",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -13412,7 +13682,7 @@
           "identificador": 2078494,
           "codigo_barras": "049022654242",
           "link": "https://fdc.nal.usda.gov/food-details/2078494/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -13421,7 +13691,10 @@
       "id": "FORM-FDC-2095330",
       "nome": "ICE CREAM",
       "marca": "HIGH ROAD",
-      "tipo_produto": "ice cream",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "sorvete",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -13628,7 +13901,7 @@
           "identificador": 2095330,
           "codigo_barras": "855734005896",
           "link": "https://fdc.nal.usda.gov/food-details/2095330/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -13637,7 +13910,10 @@
       "id": "FORM-FDC-358719",
       "nome": "ICE CREAM",
       "marca": "FRESH & EASY",
-      "tipo_produto": "ice cream",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "sorvete",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -13764,7 +14040,7 @@
           "identificador": 358719,
           "codigo_barras": "20004200",
           "link": "https://fdc.nal.usda.gov/food-details/358719/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -13773,7 +14049,10 @@
       "id": "FORM-FDC-563602",
       "nome": "FROZEN YOGURT",
       "marca": "KAYAK",
-      "tipo_produto": "frozen yogurt",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "frozen yogurt",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -13940,7 +14219,7 @@
           "identificador": 563602,
           "codigo_barras": "5206006003266",
           "link": "https://fdc.nal.usda.gov/food-details/563602/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -13949,7 +14228,10 @@
       "id": "FORM-FDC-1905426",
       "nome": "FROZEN YOGURT",
       "marca": "KEMPS",
-      "tipo_produto": "frozen yogurt",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "frozen yogurt",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -14184,7 +14466,7 @@
           "identificador": 1905426,
           "codigo_barras": "041483037701",
           "link": "https://fdc.nal.usda.gov/food-details/1905426/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -14193,7 +14475,10 @@
       "id": "FORM-FDC-2010429",
       "nome": "FROZEN YOGURT NEAPOLITAN",
       "marca": "TURKEY HILL",
-      "tipo_produto": "frozen yogurt",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "frozen yogurt",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -14440,7 +14725,7 @@
           "identificador": 2010429,
           "codigo_barras": "020735125359",
           "link": "https://fdc.nal.usda.gov/food-details/2010429/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -14449,7 +14734,10 @@
       "id": "FORM-FDC-2476723",
       "nome": "FROZEN YOGURT, CHOCOLATE",
       "marca": "HILAND",
-      "tipo_produto": "frozen yogurt",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "frozen yogurt",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -14656,7 +14944,7 @@
           "identificador": 2476723,
           "codigo_barras": "072060087420",
           "link": "https://fdc.nal.usda.gov/food-details/2476723/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -14665,7 +14953,10 @@
       "id": "FORM-FDC-1905421",
       "nome": "FROZEN YOGURT, CHOCOLATE",
       "marca": "KEMPS",
-      "tipo_produto": "frozen yogurt",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "frozen yogurt",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -14860,7 +15151,7 @@
           "identificador": 1905421,
           "codigo_barras": "041483017390",
           "link": "https://fdc.nal.usda.gov/food-details/1905421/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -14869,7 +15160,10 @@
       "id": "FORM-FDC-1949829",
       "nome": "FROZEN YOGURT, CHOCOLATE",
       "marca": "PRAIRIE FARMS",
-      "tipo_produto": "frozen yogurt",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "frozen yogurt",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -15016,7 +15310,7 @@
           "identificador": 1949829,
           "codigo_barras": "072730716315",
           "link": "https://fdc.nal.usda.gov/food-details/1949829/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -15025,7 +15319,10 @@
       "id": "FORM-FDC-2488945",
       "nome": "FROZEN YOGURT, ORANGE",
       "marca": "MIXMI",
-      "tipo_produto": "frozen yogurt",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "frozen yogurt",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -15231,7 +15528,7 @@
           "identificador": 2488945,
           "codigo_barras": "854562007287",
           "link": "https://fdc.nal.usda.gov/food-details/2488945/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -15240,7 +15537,10 @@
       "id": "FORM-FDC-1943477",
       "nome": "FROZEN YOGURT, PEACH",
       "marca": "AHOLD",
-      "tipo_produto": "frozen yogurt",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "frozen yogurt",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -15461,7 +15761,7 @@
           "identificador": 1943477,
           "codigo_barras": "688267004995",
           "link": "https://fdc.nal.usda.gov/food-details/1943477/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -15470,7 +15770,10 @@
       "id": "FORM-FDC-1927640",
       "nome": "FROZEN YOGURT, STRAWBERRY",
       "marca": "AHOLD",
-      "tipo_produto": "frozen yogurt",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "frozen yogurt",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -15691,7 +15994,7 @@
           "identificador": 1927640,
           "codigo_barras": "688267004971",
           "link": "https://fdc.nal.usda.gov/food-details/1927640/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -15700,7 +16003,10 @@
       "id": "FORM-FDC-1900966",
       "nome": "FROZEN YOGURT, STRAWBERRY",
       "marca": "SAM'S CHOICE",
-      "tipo_produto": "frozen yogurt",
+      "tipo_produto": "gelado comestível",
+      "subtipo_produto": "frozen yogurt",
+      "base_legal": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -15871,7 +16177,7 @@
           "identificador": 1900966,
           "codigo_barras": "078742051109",
           "link": "https://fdc.nal.usda.gov/food-details/1900966/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -15880,7 +16186,10 @@
       "id": "FORM-FDC-2130471",
       "nome": "CHOCOLATE MILK",
       "marca": "HARRIS TEETER",
-      "tipo_produto": "chocolate milk",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -16022,7 +16331,7 @@
           "identificador": 2130471,
           "codigo_barras": "072036729941",
           "link": "https://fdc.nal.usda.gov/food-details/2130471/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -16031,7 +16340,10 @@
       "id": "FORM-FDC-2086009",
       "nome": "CHOCOLATE MILK",
       "marca": "SMITH'S",
-      "tipo_produto": "chocolate milk",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -16108,7 +16420,7 @@
           "identificador": 2086009,
           "codigo_barras": "070424001440",
           "link": "https://fdc.nal.usda.gov/food-details/2086009/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -16117,7 +16429,10 @@
       "id": "FORM-FDC-2477737",
       "nome": "CHOCOLATE MILK",
       "marca": "CLOVER SONOMA",
-      "tipo_produto": "chocolate milk",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -16254,7 +16569,7 @@
           "identificador": 2477737,
           "codigo_barras": "070852994031",
           "link": "https://fdc.nal.usda.gov/food-details/2477737/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -16263,7 +16578,10 @@
       "id": "FORM-FDC-2476605",
       "nome": "CHOCOLATE MILK",
       "marca": "CLOVERLAND FARMS DAIRY",
-      "tipo_produto": "chocolate milk",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -16385,7 +16703,7 @@
           "identificador": 2476605,
           "codigo_barras": "049387400454",
           "link": "https://fdc.nal.usda.gov/food-details/2476605/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -16394,7 +16712,10 @@
       "id": "FORM-FDC-1938284",
       "nome": "CHOCOLATE MILK",
       "marca": "KLEINPETER",
-      "tipo_produto": "chocolate milk",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -16516,7 +16837,7 @@
           "identificador": 1938284,
           "codigo_barras": "070543113116",
           "link": "https://fdc.nal.usda.gov/food-details/1938284/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -16525,7 +16846,10 @@
       "id": "FORM-FDC-2062321",
       "nome": "CHOCOLATE MILK",
       "marca": "FARM FRESH",
-      "tipo_produto": "chocolate milk",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -16637,7 +16961,7 @@
           "identificador": 2062321,
           "codigo_barras": "013086004404",
           "link": "https://fdc.nal.usda.gov/food-details/2062321/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -16646,7 +16970,10 @@
       "id": "FORM-FDC-2476606",
       "nome": "CHOCOLATE MILK",
       "marca": "CLOVERLAND",
-      "tipo_produto": "chocolate milk",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -16768,7 +17095,7 @@
           "identificador": 2476606,
           "codigo_barras": "049387200276",
           "link": "https://fdc.nal.usda.gov/food-details/2476606/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -16777,7 +17104,10 @@
       "id": "FORM-FDC-2083472",
       "nome": "CHOCOLATE MILK",
       "marca": "PRAIRIE FARMS",
-      "tipo_produto": "chocolate milk",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -16879,7 +17209,7 @@
           "identificador": 2083472,
           "codigo_barras": "072730263079",
           "link": "https://fdc.nal.usda.gov/food-details/2083472/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -16888,7 +17218,10 @@
       "id": "FORM-FDC-2114172",
       "nome": "CHOCOLATE MILK",
       "marca": "HUNTER FARMS",
-      "tipo_produto": "chocolate milk",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -17035,7 +17368,7 @@
           "identificador": 2114172,
           "codigo_barras": "074336863967",
           "link": "https://fdc.nal.usda.gov/food-details/2114172/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -17044,7 +17377,10 @@
       "id": "FORM-FDC-2062442",
       "nome": "CHOCOLATE MILK",
       "marca": "SPARKMAN'S CREAM VALLEY",
-      "tipo_produto": "chocolate milk",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "leite com chocolate",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -17116,7 +17452,7 @@
           "identificador": 2062442,
           "codigo_barras": "894374001721",
           "link": "https://fdc.nal.usda.gov/food-details/2062442/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -17125,7 +17461,10 @@
       "id": "FORM-FDC-587398",
       "nome": "PROTEIN SHAKE",
       "marca": "Ripple Foods",
-      "tipo_produto": "protein shake",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -17297,7 +17636,7 @@
           "identificador": 587398,
           "codigo_barras": "855643006595",
           "link": "https://fdc.nal.usda.gov/food-details/587398/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -17306,7 +17645,10 @@
       "id": "FORM-FDC-2147495",
       "nome": "PROTEIN SHAKES",
       "marca": "KELLOGG'S",
-      "tipo_produto": "protein shake",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -17713,7 +18055,7 @@
           "identificador": 2147495,
           "codigo_barras": "00038000111815",
           "link": "https://fdc.nal.usda.gov/food-details/2147495/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -17722,7 +18064,10 @@
       "id": "FORM-FDC-2127179",
       "nome": "HIGH PROTEIN SHAKE",
       "marca": "PREMIER PROTEIN",
-      "tipo_produto": "protein shake",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -17969,7 +18314,7 @@
           "identificador": 2127179,
           "codigo_barras": "643843715009",
           "link": "https://fdc.nal.usda.gov/food-details/2127179/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -17978,7 +18323,10 @@
       "id": "FORM-FDC-585891",
       "nome": "NUTRITION PROTEIN SHAKE",
       "marca": "Ripple Foods",
-      "tipo_produto": "protein shake",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -18160,7 +18508,7 @@
           "identificador": 585891,
           "codigo_barras": "855643006618",
           "link": "https://fdc.nal.usda.gov/food-details/585891/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -18169,7 +18517,10 @@
       "id": "FORM-FDC-2339032",
       "nome": "PROTEIN SHAKE MILK",
       "marca": "CHOCORITE",
-      "tipo_produto": "protein shake",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -18356,7 +18707,7 @@
           "identificador": 2339032,
           "codigo_barras": "857128001880",
           "link": "https://fdc.nal.usda.gov/food-details/2339032/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -18365,7 +18716,10 @@
       "id": "FORM-FDC-2475703",
       "nome": "PROTEIN SHAKE, BANANA",
       "marca": "LABRADA",
-      "tipo_produto": "protein shake",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -18597,7 +18951,7 @@
           "identificador": 2475703,
           "codigo_barras": "710779770119",
           "link": "https://fdc.nal.usda.gov/food-details/2475703/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -18606,7 +18960,10 @@
       "id": "FORM-FDC-2476905",
       "nome": "PROTEIN SHAKE, CARAMEL",
       "marca": "EQUATE",
-      "tipo_produto": "protein shake",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -19053,7 +19410,7 @@
           "identificador": 2476905,
           "codigo_barras": "681131015790",
           "link": "https://fdc.nal.usda.gov/food-details/2476905/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -19062,7 +19419,10 @@
       "id": "FORM-FDC-2475701",
       "nome": "PROTEIN SHAKE, CHOCOLATE",
       "marca": "LEAN BODY",
-      "tipo_produto": "protein shake",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -19279,7 +19639,7 @@
           "identificador": 2475701,
           "codigo_barras": "710779770096",
           "link": "https://fdc.nal.usda.gov/food-details/2475701/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -19288,7 +19648,10 @@
       "id": "FORM-FDC-2490327",
       "nome": "PROTEIN SHAKE, CHOCOLATE",
       "marca": "ODWALLA",
-      "tipo_produto": "protein shake",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -19465,7 +19828,7 @@
           "identificador": 2490327,
           "codigo_barras": "014054135045",
           "link": "https://fdc.nal.usda.gov/food-details/2490327/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]
@@ -19474,7 +19837,10 @@
       "id": "FORM-FDC-2487924",
       "nome": "PROTEIN SHAKE, CHOCOLATE",
       "marca": "BOLTHOUSE FARMS",
-      "tipo_produto": "protein shake",
+      "tipo_produto": "bebida à base de leite (categoria a definir)",
+      "subtipo_produto": "proteico",
+      "base_legal": null,
+      "origem_classificacao": "equivalência aproximada (produto estrangeiro)",
       "tipo_fonte": "produto comercial",
       "base": "FoodData Central (Branded)",
       "mercado": "United States",
@@ -19841,7 +20207,7 @@
           "identificador": 2487924,
           "codigo_barras": "071464020194",
           "link": "https://fdc.nal.usda.gov/food-details/2487924/nutrients",
-          "data_consulta": "2026-11-30",
+          "data_consulta": "2026-12-02",
           "licenca": "Domínio público (USDA)"
         }
       ]

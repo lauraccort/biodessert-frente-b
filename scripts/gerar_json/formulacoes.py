@@ -20,6 +20,7 @@ Origens ausentes são puladas.
 
 import json
 import os
+import re
 from datetime import date
 
 import pandas as pd
@@ -50,6 +51,107 @@ FUNCAO_AGENTE_FDC = {
     "edulcorante": "edulcorante",
 }
 CULTURAS_FDC = {"cultura (genérica)", "microrganismo nomeado"}
+
+# Tipo de produto pelas categorias da legislação brasileira de produtos lácteos.
+# tipo_produto: categoria legal provável (grupo)
+# subtipo_produto: o produto específico, quando dá para saber
+# base_legal: norma brasileira que define a categoria. É referência: o DataHub não verifica
+#   se o produto cumpre a norma (isso exige composição e processo).
+# origem_classificacao: de onde veio a categoria (rótulo brasileiro, nome estimado, produto
+#   estrangeiro ou descrição dos autores do artigo).
+BASE_LEGAL = {
+    "leite fermentado": "IN MAPA nº 46/2007 (RTIQ de leites fermentados)",
+    "sobremesa láctea": "IN SDA/MAPA nº 72/2020 (RTIQ de sobremesa láctea)",
+    "bebida láctea": "Portaria SDA/MAPA nº 1.174/2024 (RTIQ de bebida láctea)",
+    "gelado comestível": "RDC Anvisa nº 713/2022 (gelados comestíveis)",
+    "composto lácteo": "Portaria SDA/MAPA nº 1.170/2024 (RTIQ de composto lácteo)",
+}
+ORIGEM_ROTULO_BR = "denominação no nome do produto (Brasil)"
+ORIGEM_ESTIMADA = "estimada pelo nome ou pela marca"
+ORIGEM_ESTRANGEIRO = "equivalência aproximada (produto estrangeiro)"
+ORIGEM_ARTIGO = "como descrito pelos autores do artigo"
+
+# FDC Branded (produtos dos EUA): termo de busca -> (categoria equivalente, subtipo).
+# Leite com chocolate e shake proteico não têm equivalente claro entre as categorias acima
+# (podem ser leite aromatizado, bebida láctea ou suplemento): ficam "a definir".
+TIPOS_FDC = {
+    "pudding": ("sobremesa láctea", "pudim"),
+    "flan": ("sobremesa láctea", "flan"),
+    "custard": ("sobremesa láctea", "creme (custard)"),
+    "mousse": ("sobremesa láctea", "mousse"),
+    "yogurt": ("leite fermentado", "iogurte"),
+    "kefir": ("leite fermentado", "kefir"),
+    "ice cream": ("gelado comestível", "sorvete"),
+    "frozen yogurt": ("gelado comestível", "frozen yogurt"),
+    "chocolate milk": ("bebida à base de leite (categoria a definir)", "leite com chocolate"),
+    "protein shake": ("bebida à base de leite (categoria a definir)", "proteico"),
+}
+# OFF e artigos: categoria pelo nome. A ordem importa: "bebida láctea fermentada" é bebida
+# láctea pela norma, então "bebida láctea" é testada antes de "fermentado".
+TIPOS_PELO_NOME = [
+    ("composto lácteo", r"composto l[aá]cteo"),
+    ("bebida láctea", r"bebida l[aá]ctea"),
+    ("gelado comestível", r"sorvete|gelad|gelato|ice cream|picol|sorbet|\bcone\b"),
+    ("leite fermentado", r"fermentad|yakult|actimel|kefir|coalhada|iogurte|iorgute|yogurt|"
+                         r"yoghurt|skyr|grego|activia|danoninho|corpus|yopro|yobem"),
+    ("sobremesa láctea", r"sobremesa|pudim|flan|mousse|panna|mingau|postre|fondant|flamby"),
+    ("bebida à base de leite (categoria a definir)",
+     r"bebida|achocolatado|milk ?shake|shake|leite com|choco ?mil|chocoleite|toddynho|whey"),
+    ("outro lácteo/ingrediente", r"creme de leite|requeij|queijo|quark|leite condensado|"
+                                 r"doce de leite"),
+]
+# Termos que, no nome de um produto brasileiro, são a própria denominação legal
+DENOMINACAO_LEGAL = (r"composto l[aá]cteo|bebida l[aá]ctea|sobremesa l[aá]ctea|leite fermentado|"
+                     r"iogurte|kefir|coalhada|sorvete|gelado comest")
+# Subtipo pelo nome do produto, na ordem: o primeiro que casar vale
+SUBTIPOS_PELO_NOME = [
+    ("frozen yogurt", r"frozen"),
+    ("kefir", r"kefir"),
+    ("coalhada", r"coalhada"),
+    ("iogurte grego", r"grego|greek|skyr"),
+    ("pudim", r"pudim|pudding"),
+    ("flan", r"\bflan"),
+    ("mousse", r"mousse"),
+    ("leite com chocolate", r"achocolatad|chocolate milk|choco ?mil|chocoleite|toddynho"),
+    ("proteico", r"whey|high protein|prote[ií]n|\d+ ?g prot|yopro"),
+    ("iogurte", r"iogurte|yogurt|activia|corpus|danoninho|yobem"),
+    ("leite fermentado", r"leite fermentado|yakult|actimel"),
+]
+
+
+def classificacao_off(nome):
+    """Categoria, subtipo, norma e origem da classificação de um produto brasileiro do OFF."""
+    tipo = classificar(nome, TIPOS_PELO_NOME) or "não identificado"
+    denominacao = re.search(DENOMINACAO_LEGAL, nome.lower()) if isinstance(nome, str) else None
+    return {
+        "tipo_produto": tipo,
+        "subtipo_produto": classificar(nome, SUBTIPOS_PELO_NOME),
+        "base_legal": BASE_LEGAL.get(tipo),
+        "origem_classificacao": ORIGEM_ROTULO_BR if denominacao else ORIGEM_ESTIMADA,
+    }
+
+
+def classificacao_fdc(termo):
+    tipo, subtipo = TIPOS_FDC.get(termo, ("não identificado", None))
+    return {"tipo_produto": tipo, "subtipo_produto": subtipo,
+            "base_legal": BASE_LEGAL.get(tipo), "origem_classificacao": ORIGEM_ESTRANGEIRO}
+
+
+def classificacao_artigo(texto):
+    """Categoria pelo que os autores chamam o produto; o texto original fica como subtipo."""
+    tipo = classificar(texto, TIPOS_PELO_NOME) or valor(texto)
+    return {"tipo_produto": tipo,
+            "subtipo_produto": valor(texto) if valor(texto) != tipo else None,
+            "base_legal": BASE_LEGAL.get(tipo), "origem_classificacao": ORIGEM_ARTIGO}
+
+
+def classificar(texto, regras):
+    """Primeiro tipo cuja expressão aparece no texto; None se nenhuma aparecer."""
+    t = texto.lower() if isinstance(texto, str) else ""
+    for tipo, padrao in regras:
+        if re.search(padrao, t):
+            return tipo
+    return None
 
 # Nutrientes do FDC Branded levados para a tabela nutricional resumida (por 100 g)
 NUTRIENTES_FDC = {
@@ -125,7 +227,7 @@ def formulacoes_off():
             "id": f"FORM-OFF-{codigo}",
             "nome": valor(p.get("nome")),
             "marca": valor(p.get("marca")),
-            "tipo_produto": valor(p.get("tipo_pelo_nome")),
+            **classificacao_off(p.get("nome")),
             "tipo_fonte": "produto comercial",
             "base": "Open Food Facts",
             "mercado": "Brasil",
@@ -203,7 +305,7 @@ def formulacoes_fdc_branded():
             "id": f"FORM-FDC-{fdc_id}",
             "nome": valor(p.get("descricao")),
             "marca": valor(p.get("marca")),
-            "tipo_produto": valor(p.get("termo_busca")),  # termo usado na busca (em inglês)
+            **classificacao_fdc(p.get("termo_busca")),
             "tipo_fonte": "produto comercial",
             "base": "FoodData Central (Branded)",
             "mercado": valor(p.get("pais_mercado")) or "EUA/Nova Zelândia",
@@ -256,7 +358,7 @@ def formulacoes_artigos():
             "id": f"FORM-ART-{fid}",
             "nome": valor(f.get("nome_ou_descricao")),
             "marca": None,
-            "tipo_produto": valor(f.get("tipo_produto")),
+            **classificacao_artigo(f.get("tipo_produto")),
             "tipo_fonte": "artigo científico",
             "base": None,
             "mercado": None,
@@ -314,7 +416,11 @@ saida = {
         "sem lista de ingredientes": "produto sem ingredientes informados na base",
     },
     "observacao": ("Percentuais estimados pelo Open Food Facts são cálculos da plataforma e não "
-                   "contam como quantidade. Culturas citadas em rótulos não comprovam efeito probiótico."),
+                   "contam como quantidade. Culturas citadas em rótulos não comprovam efeito probiótico. "
+                   "tipo_produto segue as categorias da legislação brasileira de produtos lácteos; "
+                   "base_legal indica a norma da categoria, mas o DataHub não verifica se o produto "
+                   "a cumpre, e origem_classificacao diz de onde veio a categoria (nos produtos "
+                   "estrangeiros, é só uma equivalência aproximada)."),
     "gerado_em": date.today().isoformat(),
     "total": len(registros),
     "resumo": resumo,

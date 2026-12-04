@@ -16,7 +16,9 @@ def listar_formulacoes(
     nivel_detalhe: str | None = Query(None, description="qualitativo, parcial, quantitativo "
                                                         "ou sem lista de ingredientes"),
     nome: str | None = Query(None, description="Parte do nome ou da marca. Ex.: pudim, Vigor"),
-    tipo_produto: str | None = Query(None, description="Ex.: sorvete, iogurte, mousse, pudding"),
+    tipo_produto: str | None = Query(None, description="Categoria legal ou subtipo. Ex.: "
+                                                       "sobremesa láctea, leite fermentado, bebida "
+                                                       "láctea, gelado comestível, iogurte, pudim"),
     aditivo: str | None = Query(None, description="Nome ou código do aditivo. Ex.: carragena, E407"),
     funcao: str | None = Query(None, description="Função de algum aditivo ou ingrediente. "
                                                  "Ex.: espessante, edulcorante, prebiótico"),
@@ -34,7 +36,7 @@ def listar_formulacoes(
     if nome:
         r = [f for f in r if contem(nome, f.get("nome"), f.get("marca"))]
     if tipo_produto:
-        r = [f for f in r if contem(tipo_produto, f.get("tipo_produto"))]
+        r = [f for f in r if contem(tipo_produto, f.get("tipo_produto"), f.get("subtipo_produto"))]
     if aditivo:
         r = [f for f in r if any(contem(aditivo, a.get("codigo"), a.get("nome"))
                                  for a in f["aditivos"])]
