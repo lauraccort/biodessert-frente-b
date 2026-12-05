@@ -101,6 +101,11 @@ class TestAPI(unittest.TestCase):
         r = cliente.get("/fontes", params={"base": "jecfa"})
         self.assertEqual([f["registro_id"] for f in r.json()["fontes"]], ["FUN-001"])
 
+    def test_interface(self):
+        r = cliente.get("/interface")
+        self.assertEqual(r.status_code, 200)
+        self.assertIn("text/html", r.headers["content-type"])
+
     def test_ingrediente_inexistente(self):
         self.assertEqual(cliente.get("/ingredientes/ING-9999").status_code, 404)
 

@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BioDessert DataHub · Frente B</title>
+<style>
+  :root {
+    --fundo: #f6f4ef;
+    --cartao: #ffffff;
+    --texto: #1f2a24;
+    --suave: #5d6b63;
+    --linha: #e2ddd2;
+    --verde: #1f5e4b;
+    --verde-claro: #e3efe9;
+    --ambar: #8a5a00;
+    --ambar-claro: #fbf0d9;
+    --azul: #2c4f7c;
+    --azul-claro: #e4ecf6;
+    --sombra: 0 1px 2px rgba(0,0,0,.05), 0 2px 8px rgba(0,0,0,.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fundo: #141916; --cartao: #1c2320; --texto: #e7ece9; --suave: #9fb0a7;
+      --linha: #2e3833; --verde: #7cc7aa; --verde-claro: #1f3a30; --ambar: #f0c46b;
+      --ambar-claro: #3a2f17; --azul: #9cbbe6; --azul-claro: #1f2c3d;
+      --sombra: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto);
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { background: var(--verde); color: #fff; padding: 20px 16px 0; }
+  @media (prefers-color-scheme: dark) { header { background: #183d32; } }
+  .conteudo { max-width: 1100px; margin: 0 auto; }
+  header h1 { margin: 0; font-size: 1.5rem; }
+  header p { margin: 4px 0 14px; opacity: .9; }
+  .numeros { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+  .numero { background: rgba(255,255,255,.14); border-radius: 10px; padding: 8px 14px; }
+  .numero b { display: block; font-size: 1.4rem; line-height: 1.1; }
+  .numero span { font-size: .85rem; opacity: .9; }
+  nav { display: flex; gap: 4px; overflow-x: auto; }
+  nav button { background: transparent; border: 0; color: #fff; opacity: .8; font: inherit;
+               padding: 10px 16px; border-radius: 10px 10px 0 0; cursor: pointer; white-space: nowrap; }
+  nav button[aria-selected="true"] { background: var(--fundo); color: var(--texto); opacity: 1; font-weight: 600; }
+  main { padding: 20px 16px 40px; }
+  .ajuda { color: var(--suave); margin: 0 0 14px; }
+  .filtros { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+  .filtros input, .filtros select {
+    font: inherit; padding: 9px 12px; border: 1px solid var(--linha); border-radius: 10px;
+    background: var(--cartao); color: var(--texto); min-width: 0; }
+  .filtros input[type=search] { flex: 1 1 260px; }
+  .filtros select { flex: 1 1 200px; max-width: 260px; }
+  @media (max-width: 520px) { .filtros select { max-width: none; } }
+  .contagem { color: var(--suave); font-size: .9rem; margin-bottom: 10px; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+  .cartao { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px;
+            padding: 14px; box-shadow: var(--sombra); cursor: pointer; text-align: left;
+            font: inherit; color: inherit; width: 100%; }
+  .cartao:hover, .cartao:focus-visible { border-color: var(--verde); outline: none; }
+  .cartao h3 { margin: 0 0 4px; font-size: 1rem; }
+  .cartao .sub { color: var(--suave); font-size: .85rem; margin: 0 0 8px;
+                 overflow: hidden; text-overflow: ellipsis; display: -webkit-box;
+                 -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .etiquetas { display: flex; flex-wrap: wrap; gap: 6px; }
+  .etq { font-size: .75rem; padding: 2px 8px; border-radius: 999px; background: var(--verde-claro);
+         color: var(--verde); white-space: nowrap; }
+  .etq.ambar { background: var(--ambar-claro); color: var(--ambar); }
+  .etq.azul { background: var(--azul-claro); color: var(--azul); }
+  .vazio { color: var(--suave); padding: 30px 0; text-align: center; }
+  /* painel de detalhe */
+  dialog { border: 0; border-radius: 14px; padding: 0; width: min(760px, calc(100vw - 32px));
+           max-height: calc(100vh - 40px); background: var(--cartao); color: var(--texto); }
+  dialog::backdrop { background: rgba(0,0,0,.45); }
+  .det-topo { position: sticky; top: 0; background: var(--cartao); padding: 18px 20px 12px;
+              border-bottom: 1px solid var(--linha); display: flex; gap: 12px; align-items: flex-start; }
+  .det-topo h2 { margin: 0 0 6px; font-size: 1.2rem; flex: 1; }
+  .fechar { border: 1px solid var(--linha); background: transparent; color: var(--texto);
+            border-radius: 8px; font: inherit; padding: 4px 10px; cursor: pointer; }
+  .det-corpo { padding: 6px 20px 20px; }
+  .det-corpo h4 { margin: 18px 0 8px; font-size: .95rem; color: var(--verde); }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+  th { color: var(--suave); font-weight: 500; width: 38%; }
+  td.num { text-align: right; white-space: nowrap; }
+  .lista-ing { margin: 0; padding-left: 22px; }
+  .lista-ing li { margin: 2px 0; }
+  .fonte { font-size: .88rem; padding: 8px 10px; border: 1px solid var(--linha); border-radius: 8px; margin: 6px 0; }
+  .fonte a { color: var(--azul); word-break: break-all; }
+  .aviso { background: var(--ambar-claro); color: var(--ambar); border-radius: 8px; padding: 8px 10px;
+           font-size: .88rem; margin: 10px 0; }
+  .botao-link { background: none; border: 0; color: var(--azul); font: inherit; cursor: pointer;
+                padding: 6px 0; text-decoration: underline; }
+  /* aditivos */
+  .barra-linha { display: grid; grid-template-columns: minmax(120px, 220px) 1fr 40px; gap: 10px;
+                 align-items: center; padding: 6px 0; border-bottom: 1px solid var(--linha); }
+  .barra-nome small { display: block; color: var(--suave); font-size: .78rem; }
+  .barra { height: 12px; background: var(--verde); border-radius: 0 6px 6px 0; min-width: 3px; }
+  .sobre { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 4px 20px 16px; }
+  .sobre h3 { color: var(--verde); margin: 18px 0 6px; font-size: 1.05rem; }
+  .sobre p, .sobre li { color: var(--texto); }
+  .erro { background: var(--ambar-claro); color: var(--ambar); padding: 14px; border-radius: 10px; }
+  @media (max-width: 520px) { header h1 { font-size: 1.25rem; } .barra-linha { grid-template-columns: 1fr 34px; }
+    .barra-linha .barra-fundo { grid-column: 1 / -1; grid-row: 2; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="conteudo">
+    <h1>BioDessert DataHub · Frente B</h1>
+    <p>Ingredientes e formulações de sobremesas lácteas, sempre com a fonte de cada dado.</p>
+    <div class="numeros" id="numeros"></div>
+    <nav role="tablist">
+      <button role="tab" aria-selected="true" data-aba="ingredientes">Ingredientes</button>
+      <button role="tab" aria-selected="false" data-aba="formulacoes">Formulações</button>
+      <button role="tab" aria-selected="false" data-aba="aditivos">Aditivos</button>
+      <button role="tab" aria-selected="false" data-aba="sobre">Sobre os dados</button>
+    </nav>
+  </div>
+</header>
+
+<main class="conteudo">
+  <section id="aba-ingredientes">
+    <p class="ajuda">Composição nutricional de ingredientes básicos (USDA) e fichas de ingredientes
+      funcionais, como adoçantes, fibras e gomas. Clique num ingrediente para ver os detalhes.</p>
+    <div class="filtros">
+      <input type="search" id="ing-busca" placeholder="Buscar: morango, leite, estévia, 407…" aria-label="Buscar ingrediente">
+      <select id="ing-origem" aria-label="Origem">
+        <option value="">Todas as origens</option>
+        <option value="FoodData Central">Composição (USDA)</option>
+        <option value="ficha de ingrediente funcional">Fichas funcionais</option>
+      </select>
+      <select id="ing-categoria" aria-label="Categoria"><option value="">Todas as categorias</option></select>
+    </div>
+    <div class="contagem" id="ing-contagem"></div>
+    <div class="grade" id="ing-lista"></div>
+  </section>
+
+  <section id="aba-formulacoes" hidden>
+    <p class="ajuda">Produtos comerciais (Open Food Facts e USDA) e formulações de artigos científicos.
+      O "nível de detalhe" mostra se a receita tem as quantidades de cada ingrediente.</p>
+    <div class="filtros">
+      <input type="search" id="form-busca" placeholder="Buscar por nome ou marca: pudim, Danone…" aria-label="Buscar formulação">
+      <input type="search" id="form-ingrediente" placeholder="Que contenha o ingrediente…" aria-label="Ingrediente">
+      <select id="form-categoria" aria-label="Categoria"><option value="">Todas as categorias</option></select>
+      <select id="form-origem" aria-label="Origem"><option value="">Todas as origens</option></select>
+      <select id="form-nivel" aria-label="Nível de detalhe"><option value="">Qualquer nível de detalhe</option></select>
+    </div>
+    <div class="contagem" id="form-contagem"></div>
+    <div class="grade" id="form-lista"></div>
+  </section>
+
+  <section id="aba-aditivos" hidden>
+    <p class="ajuda">Em quantos produtos cada aditivo aparece. Conta só produtos com lista de ingredientes.</p>
+    <div class="filtros">
+      <select id="adit-funcao" aria-label="Função"><option value="">Todas as funções</option></select>
+    </div>
+    <div class="contagem" id="adit-contagem"></div>
+    <div id="adit-lista"></div>
+  </section>
+
+  <section id="aba-sobre" hidden>
+    <div class="sobre" id="sobre"></div>
+  </section>
+</main>
+
+<dialog id="detalhe" aria-labelledby="det-titulo">
+  <div class="det-topo">
+    <div style="flex:1">
+      <h2 id="det-titulo"></h2>
+      <div class="etiquetas" id="det-etiquetas"></div>
+    </div>
+    <button class="fechar" id="det-fechar" aria-label="Fechar">Fechar ✕</button>
+  </div>
+  <div class="det-corpo" id="det-corpo"></div>
+</dialog>
+
+<script>
+"use strict";
+const DADOS = { geral: null, ingredientes: [], formulacoes: [], aditivos: null };
+
+// ---------- utilidades
+const $ = (id) => document.getElementById(id);
+function esc(t) {
+  return String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function simples(t) {
+  return String(t ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+}
+function contem(alvo, ...textos) {
+  const a = simples(alvo);
+  return textos.some(t => simples(t).includes(a));
+}
+function num(v) {
+  if (v === null || v === undefined || v === "") return "—";
+  if (typeof v !== "number") return esc(v);
+  return v.toLocaleString("pt-BR", { maximumFractionDigits: v < 1 ? 3 : 1 });
+}
+function data(d) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || "");
+  return m ? `${m[3]}/${m[2]}/${m[1]}` : esc(d || "não informada");
+}
+async function pegar(url) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${url}: ${r.status}`);
+  return r.json();
+}
+function opcoes(select, valores, rotulo = v => v) {
+  [...new Set(valores.filter(Boolean))].sort((a, b) => a.localeCompare(b, "pt-BR"))
+    .forEach(v => select.insertAdjacentHTML("beforeend", `<option value="${esc(v)}">${esc(rotulo(v))}</option>`));
+}
+
+// ---------- nomes em português dos principais componentes do USDA
+const PRINCIPAIS = [
+  ["Energy", "KCAL", "Energia"],
+  ["Protein", null, "Proteínas"],
+  ["Total lipid (fat)", null, "Gorduras totais"],
+  ["Fatty acids, total saturated", null, "Gorduras saturadas"],
+  ["Carbohydrate, by difference", null, "Carboidratos"],
+  ["Sugars, Total", null, "Açúcares totais"],
+  ["Fiber, total dietary", null, "Fibra alimentar"],
+  ["Calcium, Ca", null, "Cálcio"],
+  ["Sodium, Na", null, "Sódio"],
+  ["Iron, Fe", null, "Ferro"],
+  ["Potassium, K", null, "Potássio"],
+  ["Vitamin C, total ascorbic acid", null, "Vitamina C"],
+  ["Cholesterol", null, "Colesterol"],
+  ["Water", null, "Água"],
+];
+const UNIDADES = { G: "g", MG: "mg", UG: "µg", KCAL: "kcal", KJ: "kJ", IU: "UI" };
+const un = u => UNIDADES[u] || esc(u || "");
+const NIVEL_COR = { "quantitativo": "", "parcial": "azul", "qualitativo": "azul", "sem lista de ingredientes": "ambar" };
+
+// ---------- abas
+document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b));
+  document.querySelectorAll("main > section").forEach(s => s.hidden = s.id !== "aba-" + b.dataset.aba);
+  try { localStorage.setItem("biodessert-aba", b.dataset.aba); } catch (e) {}
+}));
+
+// ---------- detalhe
+const dialogo = $("detalhe");
+$("det-fechar").addEventListener("click", () => dialogo.close());
+dialogo.addEventListener("click", e => { if (e.target === dialogo) dialogo.close(); });
+function abrir(titulo, etiquetas, corpo) {
+  $("det-titulo").textContent = titulo;
+  $("det-etiquetas").innerHTML = etiquetas;
+  $("det-corpo").innerHTML = corpo;
+  dialogo.showModal();
+  $("det-corpo").scrollTop = 0;
+}
+function blocoFontes(fontes) {
+  if (!fontes || !fontes.length) return "";
+  return "<h4>De onde vêm os dados</h4>" + fontes.map(f => {
+    const nome = f.referencia || [f.base, f.conjunto].filter(Boolean).join(" · ") || f.tipo || "Fonte";
+    const extra = [f.descricao_original ? `Descrição original: ${esc(f.descricao_original)}` : "",
+                   f.doi ? `DOI: ${esc(f.doi)}` : "",
+                   f.licenca ? `Licença: ${esc(f.licenca)}` : ""].filter(Boolean).join("<br>");
+    const link = f.link ? `<br><a href="${esc(f.link)}" target="_blank" rel="noopener">${esc(f.link)}</a>` : "";
+    return `<div class="fonte"><b>${esc(nome)}</b>${f.papel ? ` (${esc(f.papel)})` : ""}
+      ${extra ? "<br>" + extra : ""}<br>Consultado em ${data(f.data_consulta)}${link}</div>`;
+  }).join("");
+}
+
+// ---------- ingredientes
+function cartaoIngrediente(i) {
+  const ficha = i.origem !== "FoodData Central";
+  const sub = ficha ? (i.descricao_uso || "") : (i.descricao_original || "");
+  const conj = ficha ? "" : (i.fontes || []).map(f => f.conjunto).join(" + ");
+  return `<button class="cartao" data-id="${esc(i.id)}">
+    <h3>${esc(i.nome)}</h3><p class="sub">${esc(sub)}</p>
+    <div class="etiquetas"><span class="etq">${esc(i.categoria || "sem categoria")}</span>
+      <span class="etq ${ficha ? "ambar" : "azul"}">${ficha ? "ficha funcional" : "USDA · " + esc(conj)}</span>
+      ${i.ins ? `<span class="etq">INS ${esc(i.ins)}</span>` : ""}</div></button>`;
+}
+function filtrarIngredientes() {
+  const busca = $("ing-busca").value.trim(), origem = $("ing-origem").value, cat = $("ing-categoria").value;
+  const lista = DADOS.ingredientes.filter(i =>
+    (!origem || i.origem === origem) && (!cat || i.categoria === cat) &&
+    (!busca || contem(busca, i.nome, i.descricao_original, i.ins, ...(i.sinonimos || []))));
+  $("ing-contagem").textContent = `${lista.length} de ${DADOS.ingredientes.length} ingredientes`;
+  $("ing-lista").innerHTML = lista.length ? lista.map(cartaoIngrediente).join("")
+    : `<p class="vazio">Nenhum ingrediente encontrado.</p>`;
+}
+function detalheIngrediente(i) {
+  if (i.origem !== "FoodData Central") return detalheFicha(i);
+  const conjPorId = Object.fromEntries((i.fontes || []).map(f => [f.fdc_id, f.conjunto]));
+  const comp = i.composicao || [];
+  const linhas = PRINCIPAIS.map(([nome, unidade, pt]) => {
+    const c = comp.find(x => x.componente === nome && (!unidade || x.unidade === unidade));
+    if (!c) return "";
+    return `<tr><th>${pt}</th><td class="num">${num(c.valor)} ${un(c.unidade)}</td>
+      <td><span class="etq ${conjPorId[c.fonte_fdc_id] === "Foundation" ? "" : "azul"}">${esc(conjPorId[c.fonte_fdc_id] || "")}</span></td></tr>`;
+  }).join("");
+  const todos = comp.map(c => `<tr><th>${esc(c.componente)}</th><td class="num">${num(c.valor)} ${un(c.unidade)}</td>
+      <td><span class="etq ${conjPorId[c.fonte_fdc_id] === "Foundation" ? "" : "azul"}">${esc(conjPorId[c.fonte_fdc_id] || "")}</span></td></tr>`).join("");
+  const juntou = (i.fontes || []).length > 1
+    ? `<p class="aviso">Este ingrediente reúne dois conjuntos do USDA. Quando os dois têm o mesmo nutriente,
+       vale o Foundation (mais recente); o que só existe no SR Legacy foi acrescentado. A etiqueta ao lado
+       de cada valor mostra de onde ele veio.</p>` : "";
+  abrir(i.nome,
+    `<span class="etq">${esc(i.categoria)}</span><span class="etq azul">Composição por 100 g</span>`,
+    `${juntou}<h4>Principais nutrientes (por 100 g)</h4><table>${linhas}</table>
+     <button class="botao-link" id="ver-todos">Ver todos os ${comp.length} componentes (nomes originais, em inglês)</button>
+     <table id="todos" hidden>${todos}</table>${blocoFontes(i.fontes)}`);
+  $("ver-todos").addEventListener("click", e => { $("todos").hidden = false; e.target.remove(); });
+}
+function comFonte(campo) {
+  if (!campo) return "—";
+  const f = campo.fonte ? ` <span class="etq">${esc(campo.fonte)}</span>` : "";
+  return `${typeof campo.valor === "number" ? num(campo.valor) : esc(campo.valor ?? "—")}${f}`;
+}
+function detalheFicha(i) {
+  const linhas = [
+    ["Outros nomes", esc((i.sinonimos || []).join(", ") || "—")],
+    ["Código INS", esc(i.ins || "não é aditivo")],
+    ["Função na sobremesa", esc((i.funcao_tecnologica || []).join(", "))],
+    ["Como é usado", esc(i.descricao_uso || "—")],
+    ["Faixa de uso", esc(i.faixa_uso_tipica || "—")],
+    ["Doçura (açúcar = 1)", esc(i.poder_adocante_relativo || "—")],
+    ["Energia (kcal por grama)", comFonte(i.energia_kcal_por_g)],
+    ["Ingestão diária aceitável", comFonte(i.ida)],
+    ["Situação no Brasil", comFonte(i.situacao_brasil)],
+    ["Efeito sobre probióticos", comFonte(i.efeito_probioticos)],
+    ["Observações", esc(i.observacoes || "—")],
+  ].map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join("");
+  const conf = (i.curadoria || {}).situacao_conferencia || "";
+  abrir(i.nome,
+    `<span class="etq">${esc(i.categoria)}</span><span class="etq ambar">ficha funcional</span>
+     ${conf ? `<span class="etq azul">${esc(conf)}</span>` : ""}`,
+    `<p class="aviso">Ficha montada pela equipe a partir de legislação e literatura. As etiquetas F01, F02…
+       indicam a fonte de cada informação (lista abaixo). Itens "a pesquisar" ainda não têm fonte.</p>
+     <table>${linhas}</table>${blocoFontes(i.fontes)}`);
+}
+
+// ---------- formulações
+function cartaoFormulacao(f) {
+  const nivel = f.nivel_detalhe || "";
+  return `<button class="cartao" data-id="${esc(f.id)}">
+    <h3>${esc(f.nome || "(sem nome)")}</h3>
+    <p class="sub">${esc([f.marca, f.base || f.tipo_fonte].filter(Boolean).join(" · "))}</p>
+    <div class="etiquetas"><span class="etq">${esc(f.tipo_produto || "não identificado")}</span>
+      ${f.subtipo_produto ? `<span class="etq">${esc(f.subtipo_produto)}</span>` : ""}
+      <span class="etq ${NIVEL_COR[nivel] ?? "azul"}">${esc(nivel)}</span></div></button>`;
+}
+function filtrarFormulacoes() {
+  const busca = $("form-busca").value.trim(), ing = $("form-ingrediente").value.trim();
+  const cat = $("form-categoria").value, origem = $("form-origem").value, nivel = $("form-nivel").value;
+  const lista = DADOS.formulacoes.filter(f =>
+    (!cat || f.tipo_produto === cat) && (!origem || (f.base || f.tipo_fonte) === origem) &&
+    (!nivel || f.nivel_detalhe === nivel) &&
+    (!busca || contem(busca, f.nome, f.marca, f.subtipo_produto)) &&
+    (!ing || (f.ingredientes || []).some(x => contem(ing, x.texto))));
+  $("form-contagem").textContent = `${lista.length} de ${DADOS.formulacoes.length} formulações`;
+  $("form-lista").innerHTML = lista.length ? lista.map(cartaoFormulacao).join("")
+    : `<p class="vazio">Nenhuma formulação encontrada.</p>`;
+}
+function detalheFormulacao(f) {
+  const ings = (f.ingredientes || []).map(x => {
+    const q = x.quantidade != null ? ` — <b>${num(x.quantidade)} ${esc(x.unidade || "")}</b>` : "";
+    const fn = x.funcao_no_produto ? ` <span class="etq">${esc(x.funcao_no_produto)}</span>` : "";
+    return `<li>${esc(x.texto)}${q}${fn}</li>`;
+  }).join("");
+  const adit = (f.aditivos || []).map(a =>
+    `<span class="etq azul">${esc(a.nome || a.codigo)}${a.funcao ? " · " + esc(a.funcao) : ""}</span>`).join("");
+  const n = f.nutricao_100g || {};
+  const temNut = ["energia_kcal", "proteina_g", "gordura_g", "acucares_g", "fibra_g"].some(k => n[k] != null);
+  const nut = temNut ? `<h4>Informação nutricional (100 g)</h4><table>
+      <tr><th>Energia</th><td class="num">${num(n.energia_kcal)} kcal</td></tr>
+      <tr><th>Proteínas</th><td class="num">${num(n.proteina_g)} g</td></tr>
+      <tr><th>Gorduras</th><td class="num">${num(n.gordura_g)} g</td></tr>
+      <tr><th>Açúcares</th><td class="num">${num(n.acucares_g)} g</td></tr>
+      <tr><th>Fibra</th><td class="num">${num(n.fibra_g)} g</td></tr></table>
+      <p class="ajuda" style="margin-top:6px">${esc(n.origem || "")}</p>` : "";
+  const proc = f.processamento ? `<h4>Preparo</h4><table>${Object.entries(f.processamento)
+      .filter(([, v]) => v).map(([k, v]) => `<tr><th>${esc(k.replace(/_/g, " "))}</th><td>${esc(v)}</td></tr>`).join("")}</table>` : "";
+  const res = (f.resultados || []).length ? `<h4>Resultados do estudo</h4><table>${f.resultados.map(r =>
+      `<tr><th>${esc(r.propriedade)}</th><td>${r.valor != null ? `<b>${num(r.valor)} ${esc(r.unidade || "")}</b><br>` : ""}${esc(r.interpretacao_autores || "")}</td></tr>`).join("")}</table>` : "";
+  const legal = `<h4>Classificação</h4><table>
+      <tr><th>Categoria</th><td>${esc(f.tipo_produto || "—")}${f.subtipo_produto ? " · " + esc(f.subtipo_produto) : ""}</td></tr>
+      <tr><th>Norma brasileira da categoria</th><td>${esc(f.base_legal || "—")}</td></tr>
+      <tr><th>Como a categoria foi definida</th><td>${esc(f.origem_classificacao || "—")}</td></tr>
+      <tr><th>Nível de detalhe</th><td>${esc(f.nivel_detalhe)} — ${esc((DADOS.geral?.formulacoes?.niveis_de_detalhe || {})[f.nivel_detalhe] || "")}</td></tr>
+    </table><p class="ajuda" style="margin-top:6px">A norma é referência: o DataHub não verifica se o produto a cumpre.</p>`;
+  const culturas = (f.culturas_no_rotulo || []).length
+    ? `<h4>Culturas citadas no rótulo</h4><p>${esc(f.culturas_no_rotulo.join(", "))}</p>
+       <p class="ajuda">Citar uma cultura no rótulo não comprova efeito probiótico.</p>` : "";
+  abrir(f.nome || f.id,
+    `<span class="etq">${esc(f.tipo_produto || "")}</span><span class="etq ${NIVEL_COR[f.nivel_detalhe] ?? "azul"}">${esc(f.nivel_detalhe)}</span>
+     <span class="etq azul">${esc(f.base || f.tipo_fonte)}</span>`,
+    `${f.marca ? `<p><b>Marca:</b> ${esc(f.marca)}</p>` : ""}
+     <h4>Ingredientes (na ordem do rótulo ou do artigo)</h4>
+     ${ings ? `<ol class="lista-ing">${ings}</ol>` : `<p class="ajuda">Sem lista de ingredientes na base de origem.</p>`}
+     ${adit ? `<h4>Aditivos identificados</h4><div class="etiquetas">${adit}</div>` : ""}
+     ${culturas}${proc}${res}${nut}${legal}${blocoFontes(f.fontes)}`);
+}
+
+// ---------- aditivos
+function mostrarAditivos() {
+  const fn = $("adit-funcao").value;
+  const itens = (DADOS.aditivos?.aditivos || []).filter(a => !fn || a.funcao === fn);
+  const max = Math.max(1, ...itens.map(a => a.formulacoes));
+  $("adit-contagem").textContent = `${itens.length} aditivos em ${DADOS.aditivos?.formulacoes_consideradas ?? 0} produtos com lista de ingredientes`;
+  $("adit-lista").innerHTML = itens.map(a => `<div class="barra-linha">
+      <div class="barra-nome">${esc(a.aditivo)}<small>${esc(a.funcao || "")}</small></div>
+      <div class="barra-fundo" title="${esc(Object.entries(a.por_base).map(([b, n]) => b + ": " + n).join(" · "))}">
+        <div class="barra" style="width:${(a.formulacoes / max * 100).toFixed(1)}%"></div></div>
+      <b>${a.formulacoes}</b></div>`).join("") || `<p class="vazio">Nenhum aditivo.</p>`;
+}
+
+// ---------- sobre
+function mostrarSobre() {
+  const g = DADOS.geral || {};
+  const ing = g.ingredientes || {}, form = g.formulacoes || {};
+  const fdc = ing.foodData_central || {}, fun = ing.fichas_de_ingredientes_funcionais || {};
+  $("sobre").innerHTML = `
+    <h3>O que é</h3>
+    <p>Protótipo do banco de dados da Frente B do BioDessert DataHub (SymbioPlus / UFRPE). Reúne ingredientes
+      e formulações de sobremesas lácteas e guarda, para cada dado, de onde ele veio e quando foi consultado.</p>
+    <h3>Ingredientes</h3>
+    <ul>
+      <li><b>${fdc.total ?? "—"} ingredientes com composição nutricional</b>, do FoodData Central (Departamento de
+        Agricultura dos EUA), dados de domínio público. Atualizado em ${data(fdc.gerado_em)}.</li>
+      <li><b>${fun.total ?? "—"} fichas de ingredientes funcionais</b> (adoçantes, fibras, gomas), montadas pela equipe
+        com legislação brasileira e literatura. Atualizado em ${data(fun.gerado_em)}.</li>
+    </ul>
+    <h3>Formulações</h3>
+    <ul>${Object.entries(form.por_origem_e_nivel_de_detalhe || {}).map(([k, v]) => `<li>${esc(k)}: <b>${v}</b></li>`).join("")}</ul>
+    <p>${esc(form.observacao || "")}</p>
+    <h3>Cuidados na leitura</h3>
+    <ul>
+      <li>Dados de produtos comerciais vêm de rótulos cadastrados por voluntários ou pela indústria e podem ter erros.</li>
+      <li>Atividade antioxidante ou prebiótica medida em laboratório não comprova benefício à saúde.</li>
+      <li>As categorias legais são uma indicação; o DataHub não verifica se os produtos cumprem as normas.</li>
+    </ul>
+    <h3>Para desenvolvedores</h3>
+    <p>Os mesmos dados estão disponíveis na API, documentada em <a href="/docs">/docs</a>.</p>`;
+}
+
+// ---------- início
+async function iniciar() {
+  try {
+    const [geral, ing, form, adit] = await Promise.all([
+      pegar("/"), pegar("/ingredientes"), pegar("/formulacoes?limite=500"), pegar("/aditivos")]);
+    Object.assign(DADOS, { geral, ingredientes: ing.ingredientes, formulacoes: form.formulacoes, aditivos: adit });
+  } catch (e) {
+    $("aba-ingredientes").innerHTML = `<p class="erro">Não foi possível carregar os dados da API (${esc(e.message)}).
+      Confira se a API está rodando e recarregue a página.</p>`;
+    return;
+  }
+  const g = DADOS.geral;
+  $("numeros").innerHTML = [
+    [g.ingredientes?.total, "ingredientes"],
+    [g.formulacoes?.total, "formulações"],
+    [DADOS.aditivos?.total_aditivos, "aditivos"],
+  ].map(([n, t]) => `<div class="numero"><b>${n ?? "—"}</b><span>${t}</span></div>`).join("");
+
+  opcoes($("ing-categoria"), DADOS.ingredientes.map(i => i.categoria));
+  opcoes($("form-categoria"), DADOS.formulacoes.map(f => f.tipo_produto));
+  opcoes($("form-origem"), DADOS.formulacoes.map(f => f.base || f.tipo_fonte));
+  opcoes($("form-nivel"), DADOS.formulacoes.map(f => f.nivel_detalhe));
+  opcoes($("adit-funcao"), (DADOS.aditivos?.aditivos || []).map(a => a.funcao));
+
+  ["ing-busca", "ing-origem", "ing-categoria"].forEach(id => $(id).addEventListener("input", filtrarIngredientes));
+  ["form-busca", "form-ingrediente", "form-categoria", "form-origem", "form-nivel"]
+    .forEach(id => $(id).addEventListener("input", filtrarFormulacoes));
+  $("adit-funcao").addEventListener("input", mostrarAditivos);
+  $("ing-lista").addEventListener("click", e => {
+    const c = e.target.closest(".cartao"); if (!c) return;
+    detalheIngrediente(DADOS.ingredientes.find(i => i.id === c.dataset.id));
+  });
+  $("form-lista").addEventListener("click", e => {
+    const c = e.target.closest(".cartao"); if (!c) return;
+    detalheFormulacao(DADOS.formulacoes.find(f => f.id === c.dataset.id));
+  });
+
+  filtrarIngredientes(); filtrarFormulacoes(); mostrarAditivos(); mostrarSobre();
+  try {
+    const aba = localStorage.getItem("biodessert-aba");
+    if (aba) document.querySelector(`nav button[data-aba="${aba}"]`)?.click();
+  } catch (e) {}
+}
+iniciar();
+</script>
+</body>
+</html>

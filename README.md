@@ -48,6 +48,10 @@ python -m uvicorn app.main:app --reload
 
 Abra http://127.0.0.1:8000/docs para testar os endpoints.
 
+Também dá para rodar com `python -m app.main`.
+
+**Interface para apresentação:** http://127.0.0.1:8000/interface mostra os mesmos dados numa página simples, para quem não é da área: busca de ingredientes e formulações, detalhes com a fonte de cada dado, frequência dos aditivos e uma explicação sobre as bases. A página fica em `app/static/interface.html` e só lê a API, sem guardar nada.
+
 | Rota | O que faz |
 |---|---|
 | `GET /` | Resumo dos dados disponíveis |
